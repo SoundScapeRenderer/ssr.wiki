@@ -1,6 +1,8 @@
 TODO
 
-extra dependencies
+See [[Installation]]
+
+Extra dependencies:
 
 * **libtool**
 * **automake**

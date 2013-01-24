@@ -19,13 +19,13 @@ If that doesn't ring a bell, just read on!
 Well, first you need a proper operating system. We recommend _Debian_ (http://www.debian.org/) or something Debian-based like _Ubuntu_ (http://www.ubuntu.com/). But the SSR should work on most modern Linux-distributions. You can also try _Arch Linux_ (http://www.archlinux.org/), if you want.
 If you are reluctant to install a new operating system on your computer, you can also install any of the above-mentioned operating systems _virtually_, for example using http://www.virtualbox.org/.
 
-The following section assumes you are using the _package manager_ of your (Debian-based) Linux distribution. It's much easier to install programs with that. However, if you prefer, you can of course also download everything as source code and compile each program yourself.
+The following list assumes you are using the _package manager_ of your (Debian-based) Linux distribution. It's much easier to install programs with that. However, if you prefer, you can of course also download everything as source code and compile each program yourself.
 
-* x
+* **make**
+* **g++**
+* **libboost-systemx.xx-dev** / **libboost-system-dev** and **libboost-threadx.xx-dev** / **libboost-thread-dev** (at least version 1.35)
 
-* y
-
-If you want to use the code directly from the Git repository, you'll need even more stuff; have a look at [Compiling from the Git repository].
+If you want to use the code directly from the Git repository, you'll need even more stuff; have a look at [[Compiling from the Git repository]].
 
 ### Download the SSR
 

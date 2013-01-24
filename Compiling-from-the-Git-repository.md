@@ -7,4 +7,4 @@ Extra dependencies:
 * **libtool**
 * **automake**
 
-Run `autogen.sh`.
+Run `./autogen.sh`.

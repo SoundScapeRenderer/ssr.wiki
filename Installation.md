@@ -6,7 +6,37 @@ But don't worry, with these instructions it _should_ be easy!
 
 ## GNU/Linux
 
-TODO
+The build process is fairly straightforward if you are used to GNU software. It basically consists of three steps:
+
+1. `./configure`
+1. `make`
+1. `make install`
+
+If that doesn't ring a bell, just read on!
+
+### Prerequisites
+
+_TODO_
+
+### Download the SSR
+
+Currently, the SSR is in a transitory phase between versions 0.3.4 and 0.4.0. You can find the older versions at http://dev.qu.tu-berlin.de/projects/ssr/files and a _preview_ version of the new stuff at http://github.com/SoundScapeRenderer/ssr/downloads.
+Sadly, the Github download section is deprecated and we are working at providing newer SSR downloads at http://spatialaudio.net/ssr.
+
+Once you downloaded the so-called _tarball_ (a file which ends in `.tar.gz`), unpack it and change to the newly created directory:
+
+    tar xvzf ssr-x.y.z.tar.gz
+    cd ssr-x.y.z/
+
+Of course, `x`, `y` and `z` should be replaced by the actual version number. If you are new to Unix-like operating systems, you should try _shell completion_: just start typing the beginning of the command (e.g. `tar xvzf ssr`) and hit the _Tab_-key. Wow, the whole file name gets completed!
+
+### Compiling
+
+_TODO_
+
+### Installing
+
+_TODO_
 
 ## Mac OS X
 

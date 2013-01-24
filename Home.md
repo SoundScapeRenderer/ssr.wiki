@@ -1,1 +1,5 @@
-Welcome to the ssr wiki!
+Welcome to the SSR wiki!
+
+[[Installation]]
+
+[[Compiling from the Git repository]]

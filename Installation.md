@@ -10,7 +10,20 @@ TODO
 
 ## Mac OS X
 
-TODO
+### App Bundle
+
+For now, there is only the old version (0.3.4) available:
+https://dev.qu.tu-berlin.de/attachments/download/1287/SoundScapeRenderer-0.3.4-MacOSX-10.6-10.7-64bit.dmg
+
+### Building from Source
+
+Mostly, the build process is the same as for GNU/Linux.
+
+To create an app bundle, use this command:
+
+`./configure --enable-app-bundle`
+
+The rest: _TODO_
 
 ## Others
 

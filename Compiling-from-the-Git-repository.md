@@ -6,3 +6,5 @@ Extra dependencies:
 
 * **libtool**
 * **automake**
+
+Run `autogen.sh`.

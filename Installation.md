@@ -21,6 +21,8 @@ If you are reluctant to install a new operating system on your computer, you can
 
 The following list assumes you are using the _package manager_ of your (Debian-based) Linux distribution. It's much easier to install programs with that. However, if you prefer, you can of course also download everything as source code and compile each program yourself.
 
+The following list is a list of packages which you should install with the package manager of your choice (`apt-get`, `aptitude`, `synaptic`, ...):
+
 * **make**
 * **g++**
 * **libboost-systemx.xx-dev** / **libboost-system-dev** and **libboost-threadx.xx-dev** / **libboost-thread-dev** (at least version 1.35)
@@ -31,6 +33,7 @@ The following list assumes you are using the _package manager_ of your (Debian-b
 * **libfftw3-dev**
 * **libsndfile1-dev**
 * **libjack-dev** or **libjack-jackd2-dev**
+* **jackd** or **jackd1** or **jackd2**
 * **pkg-config**
 
 If you want to use the code directly from the Git repository, you'll need even more stuff; have a look at [[Compiling from the Git repository]].

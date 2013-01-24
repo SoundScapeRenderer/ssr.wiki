@@ -57,7 +57,7 @@ Before actually compiling, you have to run
     ./configure
 
 This checks all dependencies and prepares the system for compilation. If there is an error message, check if you have installed all prerequisites (see above).
-If it still doesn't work, have a look at [[Configuring the SSR]].
+If it still doesn't work, have a look at [[Configuring the Build Process]].
 If everything went smoothly, you can continue with the next step:
 
     make
@@ -66,7 +66,12 @@ This will take some time (maybe a few minutes). If you have a multi-core or mult
 
 ### Installing
 
-_TODO_
+Until now, everything was happening in the _source directory_ (something like `ssr-x.x.x/`).
+To be really useful, the SSR should be installed on the system with the command
+
+    make install
+
+On some systems you need root privileges for this step. However, it's more secure if you set up your system to be able to do it as a normal user. On Debian, it's enough to add your username to the `staff` group. Just run this command (as root): `adduser myuser staff` (replacing `myuser` by your actual user name).
 
 ## Mac OS X
 

@@ -52,7 +52,17 @@ Of course, `x`, `y` and `z` should be replaced by the actual version number. If 
 
 ### Compiling
 
-_TODO_
+Before actually compiling, you have to run
+
+    ./configure
+
+This checks all dependencies and prepares the system for compilation. If there is an error message, check if you have installed all prerequisites (see above).
+If it still doesn't work, have a look at [[Configuring the SSR]].
+If everything went smoothly, you can continue with the next step:
+
+    make
+
+This will take some time (maybe a few minutes). If you have a multi-core or multi-processor computer you can speed up things by specifying the number of processes you want to use with `make -j8` (or any other number you choose).
 
 ### Installing
 

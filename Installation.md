@@ -16,7 +16,9 @@ If that doesn't ring a bell, just read on!
 
 ### Prerequisites
 
-_TODO_
+Well, first you need a proper operating system. We recommend _Debian_ (http://www.debian.org/) or something Debian-based like _Ubuntu_ (http://www.ubuntu.com/). But the SSR should work on most modern Linux-distributions. You can also try _Arch Linux_ (https://www.archlinux.org/), if you want.
+
+If you are reluctant to install a new operating system on your computer, you can also install any of the above-mentioned operating systems _virtually_, for example using http://www.virtualbox.org/.
 
 ### Download the SSR
 

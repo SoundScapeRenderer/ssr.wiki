@@ -90,7 +90,7 @@ To create an app bundle, use this command:
 
 The rest: _TODO_
 
-For now, have a look there: https://dev.qu.tu-berlin.de/projects/ssr/wiki/SSR_for_MacOSX
+For now, have a look there: http://dev.qu.tu-berlin.de/projects/ssr/wiki/SSR_for_MacOSX
 
 ## Others
 

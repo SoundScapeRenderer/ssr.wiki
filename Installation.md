@@ -71,8 +71,8 @@ To be really useful, the SSR should be installed on the system with the command
 
     make install
 
-On some systems you need root privileges for this step. However, it's easier if you set up your system to be able to do it as a normal user. On Debian, it's enough to add your username to the `staff` group. Just run this command (as root): `adduser myuser staff` (replacing `myuser` by your actual user name).
-On other systems you may try something like this (again, as root): `chown myuser:myuser /usr/local -R` (again, replacing `myuser` by your actual user name).
+On some systems you need root privileges for this step. However, it's easier if you set up your system to be able to do it as a normal user. On Debian, it's enough to add your username to the `staff` group. Just run this command (as root or using `sudo`): `adduser myuser staff` (replacing `myuser` by your actual user name).
+On other systems you may try something like this (again, as root or using `sudo`): `chown myuser:myuser /usr/local -R` (again, replacing `myuser` by your actual user name).
 
 ## Mac OS X
 

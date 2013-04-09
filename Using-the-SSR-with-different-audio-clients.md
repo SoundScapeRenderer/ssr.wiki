@@ -20,7 +20,7 @@ it is necessary to install the vlc media player with its jack plugin (for exampl
     "Binaural-Renderer" in the "Connect to clients matching"-box. Do not forget to    	  enable "Automatically connect to writable clients" above.
     (Otherwise you have to connect the audio output of vlc with the SSR input    	 after every played audio file using jack.)
 
-    ( _Note_: If you want to use another Renderer, e.g. for WFS, you have to enter "WFS-Renderer" in the box) ![vlc player preferences](http://img22.imageshack.us/img22/5126/manualvlcjackssr.png)
+    ( _Note_: If you want to use another Renderer, e.g. for WFS, you have to enter "WFS-Renderer" in the box) ![VLC player preferences](images/screenshot_vlc.png)
 
 
 

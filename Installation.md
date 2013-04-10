@@ -83,7 +83,7 @@ https://dev.qu.tu-berlin.de/attachments/download/1287/SoundScapeRenderer-0.3.4-M
 
 ### JACK Issues
 
-If you are using the free JACK from http://jackosx.com/, you may encounter problems saving the preferences first time from any user. This can be dealt by logging to your system as an administrator and saving the first time preferences.From that on, the JACK can be started successfully from any user. Not doing so may result in a pop-up error message telling you the JACK could not be started. 
+If you are using the freely available JACK from http://jackosx.com/, you may encounter problems when saving the preferences first time from any user. This can be dealt by logging to your system as an administrator and saving the first time preferences.From that on, the JACK can be started successfully from any user. Not doing so may result in a pop-up error message telling you the JACK could not be started. 
 
 ### Building from Source
 

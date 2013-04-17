@@ -1,4 +1,4 @@
-# Configuration Files
+# Configuration Fil
 
 Most options of the SSR can be specified using configuration files.
 Configuration files are loaded automatically from several fixed paths in the file system (if available) and from arbitrary paths given with the `--config` command line option.

@@ -27,3 +27,8 @@ Configuration files are loaded in the following order, if certain options are sp
 To see all (?) possible options, have a look at the file `data/ssr.conf.example`.
 
 ## Running via Command Line (Terminal)
+
+Both the Jack and the SSR can be started on the Terminal line by using:
+
+      open -a SoundScapeRenderer
+      open -a Jackpilot

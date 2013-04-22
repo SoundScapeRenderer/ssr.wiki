@@ -39,6 +39,12 @@ Both the Jack and the SSR can be started on the Terminal line by using:
       open -a Jackpilot
       open -a SoundScapeRenderer
 
+
+If the SSR is placed in /Applications and was run several times already, OS X should find it.
+If not you would have to specify the full path, i.e.:
+
+    open /Applications/SoundScapeRenderer-0.3.1/SoundScapeRenderer.app
+
 The SSR starts with a prompt for Renderer selection, with the default renderer set on the Binaural renderer. As mentioned above, on the section "Specifying more options on Config files", more options at the start up can be specified using the config file.
 
 To start the SSR using a different renderer module and skip the prompt for the selection do:

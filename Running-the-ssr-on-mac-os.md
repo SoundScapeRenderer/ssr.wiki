@@ -33,5 +33,7 @@ Both the Jack and the SSR can be started on the Terminal line by using:
       open -a Jackpilot
       open -a SoundScapeRenderer
 
-The SSR starts with the option of Renderer selection, with the default renderer set on the Binaural renderer. As mentioned above, on the section "Specifying more options on Config files", more options at the start up can be specified using the config file.
+The SSR starts with a prompt for Renderer selection, with the default renderer set on the Binaural renderer. As mentioned above, on the section "Specifying more options on Config files", more options at the start up can be specified using the config file.
+
+To start the SSR using a different renderer module and skip the prompt for the selection do:
 

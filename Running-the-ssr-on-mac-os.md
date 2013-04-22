@@ -16,5 +16,12 @@ After double-clicking on the SSR icon you can only select the renderer type, to 
 
 As a starting point, we're providing an example configuration file in Extras/ssr.conf.example, you can copy this to any of the locations given below and change the relevant settings.
 
-* Global
+Configuration files are loaded in the following order from, if certain options are specified more than once, the last occurence counts:
 
+1. `/Library/SoundScapeRenderer/ssr.conf`
+1. `/etc/ssr.conf`
+1. `$HOME/Library/SoundScapeRenderer/ssr.conf`
+1. `$HOME/.ssr/ssr.conf`
+1. the path(s) specified with the `--config` option(s)
+
+To see all (?) possible options, have a look at the file `data/ssr.conf.example`.

@@ -28,6 +28,10 @@ To see all (?) possible options, have a look at the file `data/ssr.conf.example`
 
 ## Running via Command Line (Terminal)
 
+The .app bundle is more convenient, but brings limitations when using the command line. The included start script changes the working directory to the directory that includes the SSR .app bundle, so only absolute paths should be used on the command line.
+
+What can be done using config files, should be done using config files.
+
 Both the Jack and the SSR can be started on the Terminal line by using:
 
       open -a Jackpilot

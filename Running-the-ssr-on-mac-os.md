@@ -15,3 +15,6 @@ The SSR and Jack must have the same sampling rate, otherwise error will be gener
 After double-clicking on the SSR icon you can only select the renderer type, to specify more options (and there are many more!) you should use a config file.
 
 As a starting point, we're providing an example configuration file in Extras/ssr.conf.example, you can copy this to any of the locations given below and change the relevant settings.
+
+* Global
+

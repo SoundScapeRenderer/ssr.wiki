@@ -25,3 +25,5 @@ Configuration files are loaded in the following order, if certain options are sp
 1. the path(s) specified with the `--config` option(s)
 
 To see all (?) possible options, have a look at the file `data/ssr.conf.example`.
+
+## Running via Command Line (Terminal)

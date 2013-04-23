@@ -10,7 +10,7 @@
 When the SSR is started, a Terminal window displaying the standard SSR output is automatically opened, too. If the SSR closes with an error, it remains open for you to inspect the error messages.
 
 
-The SSR and Jack must have the same sampling rate, otherwise error will be generated.
+The SSR and JACK must have the same sampling rate, otherwise error will be generated.
 
 ### Specifying more options on **Config files**
 

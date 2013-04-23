@@ -59,4 +59,8 @@ To also load a scene do:
 
 If the path name of the scene has spaces,then the spaces have to be escaped using backslashes!
 
+In addition to the config files in standard locations mentioned above, you can also specify a config file on the command line:
+
+    open -a SoundScapeRenderer --args "--config=my_config_file.conf"
+
 To learn about other command line parameters, have a look at the Manual: https://dev.qu.tu-berlin.de/projects/ssr/files

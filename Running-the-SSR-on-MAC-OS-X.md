@@ -58,3 +58,5 @@ To also load a scene do:
      open -a SoundScapeRenderer --args "--binaural /absolute/path/to/scene" 
 
 If the path name of the scene has spaces,then the spaces have to be escaped using backslashes!
+
+To learn about other command line parameters, have a look at the Manual: https://dev.qu.tu-berlin.de/projects/ssr/files

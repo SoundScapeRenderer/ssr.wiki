@@ -49,6 +49,10 @@ The SSR starts with a prompt for Renderer selection, with the default renderer s
 
 To start the SSR using a different renderer module and skip the prompt for the selection do:
 
-    open -a SoundScapeRenderer --args "--XXX" (Replace the XXX by the name of the renderer, "binaural" for example.) 
+    open -a SoundScapeRenderer --args "--XXX " (Replace the XXX  by the name of the renderer, "binaural" for example.) 
 
 The "--args" should always be remembered when using the Terminal in Mac IOS and when using more than one arguments, the arguments should be inclosed by "".
+
+To also load a scene do:
+
+     open -a SoundScapeRenderer --args "--binaural /absolute/path/to/scene" 

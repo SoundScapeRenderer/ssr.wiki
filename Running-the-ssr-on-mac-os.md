@@ -56,3 +56,5 @@ The "--args" should always be remembered when using the Terminal in Mac IOS and 
 To also load a scene do:
 
      open -a SoundScapeRenderer --args "--binaural /absolute/path/to/scene" 
+
+If the path name of the scene has spaces,then the spaces have to be escaped using backslashes!

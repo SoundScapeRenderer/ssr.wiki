@@ -91,10 +91,10 @@ On the MacBooks tested, the serial ports were called /dev/tty.usbserial-00001004
 
 To make the SSR use the InterSense tracker with these ports, you have two options:
 
-1) Using the command line (only one port can be specified):
+1. 1) Using the command line (only one port can be specified):
 
 open -a SoundScapeRenderer --args "--tracker=intersense --tracker-port=/dev/tty.usbserial-XXXXXXXX" 
-2) Using config files:
+1. 2) Using config files:
 
 Add these lines to a config file (multiple ports can be specified):
 

@@ -61,11 +61,11 @@ If the path name of the scene has spaces,then the spaces have to be escaped usin
 
 In addition to the config files in standard locations mentioned above, you can also specify a config file on the command line:
 
-    open -a SoundScapeRenderer --args "--config=my_config_file.conf"
+     open -a SoundScapeRenderer --args "--config=my_config_file.conf"
 
 
 When you want to record the output of the SSR and play it back again, you should always provide the .wav extension of the file name, along with the absolute path of your desired destination location for the file. As an example, if you want to run the SSR and record the out put to a file name output.wav, you would need the command give below:
 
-   open -a SoundScapeRenderer --args --record=/tmp/output.wav
+     open -a SoundScapeRenderer --args --record=/tmp/output.wav
 
 To learn about other command line parameters, have a look at the Manual: https://dev.qu.tu-berlin.de/projects/ssr/files

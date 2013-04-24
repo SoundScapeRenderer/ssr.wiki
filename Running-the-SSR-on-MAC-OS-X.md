@@ -73,3 +73,31 @@ When you want to record the output of the SSR and play it back again, you should
 But if you use a relative path instead of the absolute path, the file which contains the output of the SSR will be saved inside the directory of the SoundScape Renderer in the Applications folder.
 
 To learn more about other command line parameters, have a look at the Manual: https://dev.qu.tu-berlin.de/projects/ssr/files
+
+## Using a Head-Tracker
+
+### Running with InterSense tracker support
+
+Due to copyright reasons the SSR does not come with InterSense tracker support built in. So first you have to build the SSR with InterSense tracker support yourself or ask someone to do it for you.
+
+If you are using an USB-to-Serial interface with your tracker, you need to install drivers for that.
+These seem to work fine for the interface made by InterSense: http://www.ftdichip.com/Drivers/VCP.htm
+
+To check if the system sees the tracker do:
+
+     ls -l /dev/tty.usb*
+
+On the MacBooks tested, the serial ports were called /dev/tty.usbserial-00001004 or /dev/tty.usbserial-00002006, depending on which USB port was used.
+
+To make the SSR use the InterSense tracker with these ports, you have two options:
+
+1) Using the command line (only one port can be specified):
+
+open -a SoundScapeRenderer --args "--tracker=intersense --tracker-port=/dev/tty.usbserial-XXXXXXXX" 
+2) Using config files:
+
+Add these lines to a config file (multiple ports can be specified):
+
+TRACKER = intersense
+TRACKER_PORTS = /dev/tty.usbserial-XXXXXXXX /dev/tty.usbserial-YYYYYYYY
+It's recommended to use the config file aproach - best use a global config file.

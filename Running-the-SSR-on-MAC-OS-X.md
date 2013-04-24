@@ -49,9 +49,11 @@ The SSR starts with a prompt for Renderer selection, with the default renderer s
 
 To start the SSR using a different renderer module and skip the prompt for the selection do:
 
-    open -a SoundScapeRenderer --args "--XXX " (Replace the XXX  by the name of the renderer, "binaural" for example.) 
+    open -a SoundScapeRenderer --args "--binaural" 
 
-The "--args" should always be remembered when using the Terminal in Mac IOS and when using more than one arguments, the arguments should be inclosed by "".
+Or if you want to use another renderer you can 'write' 
+
+The `--args` should always be remembered when using the Terminal in Mac IOS and the arguments should always be inclosed by "".
 
 To also load a scene do:
 
@@ -66,7 +68,7 @@ In addition to the config files in standard locations mentioned above, you can a
 
 When you want to record the output of the SSR and play it back again, you should always provide the .wav extension of the file name, along with the absolute path of your desired destination location for the file. As an example, if you want to run the SSR and record the out put to a file name output.wav, you would need the command give below:
 
-     open -a SoundScapeRenderer --args --record=/tmp/output.wav
+     open -a SoundScapeRenderer --args "--record=/tmp/output.wav"
 
 But if you use a relative path instead of the absolute path, the file which contains the output of the SSR will be saved inside the directory of the SoundScape Renderer in the Applications folder.
 

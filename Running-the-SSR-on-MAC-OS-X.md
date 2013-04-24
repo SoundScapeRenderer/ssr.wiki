@@ -36,8 +36,8 @@ What can be done using config files, should be done using config files.
 
 Both the Jack and the SSR can be started on the Terminal line by using:
 
-      open -a Jackpilot
-      open -a SoundScapeRenderer
+    open -a Jackpilot
+    open -a SoundScapeRenderer
 
 
 If the SSR is placed in /Applications and was run several times already, OS X should find it.

@@ -93,7 +93,7 @@ To make the SSR use the InterSense tracker with these ports, you have two option
 
 1.  Using the command line (only one port can be specified):
 
-       open -a SoundScapeRenderer --args "--tracker=intersense --tracker-port=/dev/tty.usbserial-XXXXXXXX" 
+         open -a SoundScapeRenderer --args "--tracker=intersense --tracker-port=/dev/tty.usbserial-XXXXXXXX" 
 
 1.   Using config files:
 

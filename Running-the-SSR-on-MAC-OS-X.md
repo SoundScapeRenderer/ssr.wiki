@@ -40,7 +40,7 @@ Both the Jack and the SSR can be started on the Terminal line by using:
     open -a SoundScapeRenderer
 
 
-If the SSR is placed in /Applications and was run several times already, OS X should find it.
+If the SSR is placed in `/Applications` and was run several times already, OS X should find it.
 If not you would have to specify the full path, i.e.:
 
     open /Applications/SoundScapeRenderer-0.3.1/SoundScapeRenderer.app

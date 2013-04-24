@@ -68,4 +68,6 @@ When you want to record the output of the SSR and play it back again, you should
 
      open -a SoundScapeRenderer --args --record=/tmp/output.wav
 
+But if you use a relative path instead of the absolute path, the file which contains the output of the SSR will be saved inside the directory of the SoundScape Renderer in the Applications folder.
+
 To learn more about other command line parameters, have a look at the Manual: https://dev.qu.tu-berlin.de/projects/ssr/files

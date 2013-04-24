@@ -68,4 +68,4 @@ When you want to record the output of the SSR and play it back again, you should
 
      open -a SoundScapeRenderer --args --record=/tmp/output.wav
 
-To learn about other command line parameters, have a look at the Manual: https://dev.qu.tu-berlin.de/projects/ssr/files
+To learn more about other command line parameters, have a look at the Manual: https://dev.qu.tu-berlin.de/projects/ssr/files

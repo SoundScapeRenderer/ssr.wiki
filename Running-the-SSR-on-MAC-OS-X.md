@@ -87,7 +87,7 @@ To check if the system sees the tracker do:
 
      ls -l /dev/tty.usb*
 
-On the MacBooks tested, the serial ports were called /dev/tty.usbserial-00001004 or /dev/tty.usbserial-00002006, depending on which USB port was used.
+On the MacBooks tested, the serial ports were called `dev/tty.usbserial-00001004 or /dev/tty.usbserial-00002006` depending on which USB port was used.
 
 To make the SSR use the InterSense tracker with these ports, you have two options:
 

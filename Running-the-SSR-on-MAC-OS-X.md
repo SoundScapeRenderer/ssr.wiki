@@ -102,3 +102,29 @@ Add these lines to a config file (multiple ports can be specified):
        TRACKER = intersense
        TRACKER_PORTS = /dev/tty.usbserial-XXXXXXXX /dev/tty.usbserial-YYYYYYYY
 It's recommended to use the config file aproach - best use a global config file.
+
+
+### Running with Razor AHRS tracker support
+
+If you happen not to own a Polhemus or InterSense tracker to do your head-tracking, an alternative would be to use our DIY low-cost Razor AHRS tracker.
+
+If you have Arduino installed on you machine, FTDI drivers will be there too. Otherwise get the driver from http://www.ftdichip.com/Drivers/VCP.htm
+
+To check if the system sees the tracker do:
+
+ls -l /dev/tty.usb*
+This should give you something like /dev/tty.usbserial-A700eEhN.
+
+To make the SSR use these Razor AHRS tracker, you have two options:
+
+1.  Using the command line:
+
+        open -a SoundScapeRenderer --args "--tracker=razor --tracker-port=/dev/tty.usbserial-XXXXXXXX" 
+
+1.  Using config files:
+
+Add these lines to a config file:
+
+     TRACKER = intersense
+     TRACKER_PORTS = /dev/tty.usbserial-XXXXXXXX
+It's recommended to use the config file aproach - best use a global config file.

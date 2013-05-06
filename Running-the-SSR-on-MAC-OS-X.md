@@ -112,8 +112,7 @@ If you have Arduino installed on you machine, FTDI drivers will be there too. Ot
 
 To check if the system sees the tracker do:
 
-ls -l /dev/tty.usb*
-This should give you something like /dev/tty.usbserial-A700eEhN.
+ `ls -l /dev/tty.usb*` This should give you something like /dev/tty.usbserial-A700eEhN.
 
 To make the SSR use these Razor AHRS tracker, you have two options:
 

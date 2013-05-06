@@ -141,3 +141,25 @@ Tested with version 3.2.6.
 Can be downloaded from http://developer.apple.com/, but you have to register as developer first. It's maybe easier to install an older XCode from an OS X install DVD (there is something called "Optional Installs") and run an update afterwards.
 
 #### MacPorts
+
+Tested with version 1.9.2
+
+Download here: http://www.macports.org/
+
+Then open a terminal and do an initial ports tree update
+
+   sudo port selfupdate
+
+If that is not working it's most likely because the router won't let you use rsync. So we switch to http:
+
+   sudo nano /opt/local/etc/macports/sources.conf
+
+Comment out the rsync entry
+
+   #rsync://rsync.macports.org/release/ports/ [default]
+
+And add a line
+
+   http://www.macports.org/files/ports.tar.gz [default]
+
+Now save the file and try the selfupdate again.

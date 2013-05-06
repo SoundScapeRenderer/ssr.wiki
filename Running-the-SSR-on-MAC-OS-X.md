@@ -78,7 +78,7 @@ To learn more about other command line parameters, have a look at the manual: ht
 
 ### Running with InterSense tracker support
 
-Due to copyright reasons the SSR does not come with InterSense tracker support built in. So first you have to build the SSR with InterSense tracker support yourself or ask someone to do it for you.
+Due to copyright reasons, the SSR does not come with a built-in InterSense tracker support . So first you have to build the SSR with InterSense tracker support yourself or ask someone to do it for you.
 
 If you are using a USB-to-Serial interface with your tracker, you need to install drivers for that.
 This seems to work fine for the interface made by InterSense: http://www.ftdichip.com/Drivers/VCP.htm

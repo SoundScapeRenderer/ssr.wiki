@@ -127,3 +127,7 @@ Add these lines to a config file:
      TRACKER = intersense
      TRACKER_PORTS = /dev/tty.usbserial-XXXXXXXX
 It's recommended to use the config file aproach - best use a global [config file](https://github.com/SoundScapeRenderer/ssr/wiki/Configuration-Files).
+
+## Building the SSR on Mac OS X
+
+The following is an overview of instructions of how and what to set up to build the SSR for Mac OS X. Currently building is supported on OS X Snow Leopard (10.6.x) and its tested with 10.6.6 and 10.6.7. 

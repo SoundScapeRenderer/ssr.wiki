@@ -113,4 +113,4 @@ Get the SDK from http://www.intersense.com/. It should contain a dynamic library
 Put libisense.dylib into /usr/local/lib
 Put InterSense header files into /usr/local/include/intersense
 
-Then build like described above, but add CPPFLAGS=-I/usr/local/include/intersense to the configure parameters. So to build locally you would do:
+Then build like described [above](https://github.com/SoundScapeRenderer/ssr/wiki/Building-the-SSR-from-scratch#building-the-ssr-on-mac-os-x), but add CPPFLAGS=-I/usr/local/include/intersense to the configure parameters. So to build locally you would do:

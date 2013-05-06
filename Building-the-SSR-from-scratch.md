@@ -20,3 +20,10 @@ You can pass arguments to the SSR the same way you would do it on Linux, have a 
 
      ./configure JACK_LIBS="-L/usr/local/lib -ljack" JACK_CFLAGS=-I/usr/local/include/jack --enable-app-  bundle
      make dmg
+
+
+You can also name the .dmg:
+
+
+    ./configure JACK_LIBS="-L/usr/local/lib -ljack" JACK_CFLAGS=-I/usr/local/include/jack --enable-app-bundle="SoundScapeRenderer-0.3.1-MacOSX-10.6-64bit.dmg" 
+make dmg

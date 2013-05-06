@@ -4,7 +4,7 @@ The SoundScape Renderer (SSR) can be used on systems running GNU/Linux and on Ma
 For Mac OS X we provide a pre-compiled app-bundle and for GNU/Linux you have to (and for Mac OS X you can) compile the SSR from the source code.
 But don't worry, with these instructions it _should_ be easy!
 
-## GNU/Linux
+##<a id="gnu"></a> GNU/Linux
 
 The build process is fairly straightforward if you are used to GNU software. It basically consists of three steps:
 

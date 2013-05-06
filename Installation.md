@@ -8,7 +8,7 @@ But don't worry, with these instructions it _should_ be easy!
 
 ### [GNU/Linux](GNU Linux)
 
-### Mac OS X
+### [Mac OS X](Mac OS X Installation)
 
 ### <a id="deg"></a> Others
 

@@ -116,5 +116,5 @@ Put InterSense header files into /usr/local/include/intersense
 Then build like described [above](https://github.com/SoundScapeRenderer/ssr/wiki/Building-the-SSR-from-scratch#building-the-ssr-on-mac-os-x), but add CPPFLAGS=-I/usr/local/include/intersense to the configure parameters. So to build locally you would do:
 
 
-  ./configure JACK_LIBS="-L/usr/local/lib -ljack" JACK_CFLAGS=-I/usr/local/include/jack CPPFLAGS=-I/usr/local/include/intersense
+       ./configure JACK_LIBS="-L/usr/local/lib -ljack" JACK_CFLAGS=-I/usr/local/include/jack CPPFLAGS=-I/usr/local/include/intersense
 make

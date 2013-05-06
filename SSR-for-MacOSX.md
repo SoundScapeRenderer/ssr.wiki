@@ -163,3 +163,14 @@ And add a line
         http://www.macports.org/files/ports.tar.gz [default]
 
 Now save the file and try the selfupdate again.
+
+#### MacPorts ports
+
+These ports have to be installed (dependencies are installed automatically)
+
+* pkgconfig
+* libsndfile
+* fftw-3-single
+* qt4-mac
+* boost
+* libxml2

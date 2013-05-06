@@ -34,7 +34,7 @@ The SoundScape Renderer (SSR) is a tool for real-time spatial audio reproduction
           * Running with InterSense tracker support
           * Running with Razor AHRS tracker support
 
-1. Building the SSR on Mac OS X
+1. [Building the SSR on Mac OS X](https://github.com/SoundScapeRenderer/ssr/wiki/Building-the-SSR-from-scratch)
       
 
                 

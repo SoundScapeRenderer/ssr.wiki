@@ -36,7 +36,7 @@ The following list is a list of packages which you should install with the packa
 * **jackd** or **jackd1** or **jackd2**
 * **pkg-config**
 
-If you want to use the code directly from the [SSR Git repository](http://github.com/SoundScapeRenderer/ssr), you'll need even more stuff; [have](##Others) a look at [[Compiling from the Git repository]].
+If you want to use the code directly from the [SSR Git repository](http://github.com/SoundScapeRenderer/ssr), you'll need even more stuff; [have](##deg) a look at [[Compiling from the Git repository]].
 
 ### Download the SSR
 
@@ -97,6 +97,6 @@ The rest: _TODO_
 
 For now, have a look there: http://dev.qu.tu-berlin.de/projects/ssr/wiki/SSR_for_MacOSX
 
-## Others
+## <a id="deg"></a> Others
 
 We didn't try any other operating systems, but if you did, feel free to edit this Wiki-page or drop us a note at ssr@spatialaudio.net.

@@ -36,7 +36,7 @@ The SoundScape Renderer (SSR) is a tool for real-time spatial audio reproduction
 
 1. Building the SSR on Mac OS X
           * Installing XCode
-          *  Installing MacPorts
+          * Installing MacPorts
           * Installing Ecasound
           * Installing JackOSX       
 

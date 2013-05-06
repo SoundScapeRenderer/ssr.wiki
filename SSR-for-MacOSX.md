@@ -196,3 +196,6 @@ In Terminal go into the unpacked ecasound folder and do:
       make
 
       sudo make install
+
+
+#### JackOSX

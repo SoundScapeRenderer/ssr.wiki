@@ -7,7 +7,7 @@
 
 <!--  -->
 
-When the SSR is started, a Terminal window displaying the standard SSR output is automatically opened, too. If the SSR closes with an error, it remains open for you to inspect the error messages.
+When the SSR is started, a Terminal window displaying the standard SSR output is automatically opened. If the SSR closes with an error, it remains open for you to inspect the error messages.
 
 
 The SSR and JACK must have the same sampling rate, otherwise error will be generated.
@@ -34,18 +34,18 @@ The .app bundle is more convenient, but brings limitations when using the comman
 
 What can be done using config files, should be done using config files.
 
-Both the Jack and the SSR can be started on the Terminal line by using:
+Both the JACK and the SSR can be started on the Terminal line by using:
 
-    open -a Jackpilot
+    open -a JackPilot
     open -a SoundScapeRenderer
 
 
 If the SSR is placed in `/Applications` and was run several times already, OS X should find it.
-If not you would have to specify the full path, i.e.:
+If not, you would have to specify the full path, i.e.:
 
     open /Applications/SoundScapeRenderer-0.3.1/SoundScapeRenderer.app
 
-The SSR starts with a prompt for Renderer selection, with the default renderer set on the Binaural renderer. As mentioned above, on the section "Specifying more options on Config files", more options at the start up can be specified using the config file.
+The SSR starts with a prompt for renderer selection, with the default renderer set on the Binaural renderer. As mentioned above, on the section "Specifying more options on Config files", more options at the start up can be specified using the config file.
 
 To start the SSR using a different renderer module and skip the prompt for the selection do:
 
@@ -66,13 +66,13 @@ In addition to the config files in standard locations mentioned above, you can a
      open -a SoundScapeRenderer --args "--config=my_config_file.conf"
 
 
-When you want to record the output of the SSR and play it back again, you should always provide the .wav extension of the file name, along with the absolute path of your desired destination location for the file. As an example, if you want to run the SSR and record the out put to a file name output.wav, you would need the command give below:
+When you want to record the output of the SSR and play it back again, you should always provide the .wav extension of the file name, along with the absolute path of your desired destination location for the file. As an example, if you want to run the SSR and record the out put to a file name output.wav, you would need the command given below:
 
      open -a SoundScapeRenderer --args "--record=/tmp/output.wav"
 
 But if you use a relative path instead of the absolute path, the file which contains the output of the SSR will be saved inside the directory of the SoundScape Renderer in the Applications folder.
 
-To learn more about other command line parameters, have a look at the Manual: https://dev.qu.tu-berlin.de/projects/ssr/files
+To learn more about other command line parameters, have a look at the manual: https://dev.qu.tu-berlin.de/projects/ssr/files
 
 ## Using a Head-Tracker
 
@@ -80,8 +80,8 @@ To learn more about other command line parameters, have a look at the Manual: ht
 
 Due to copyright reasons the SSR does not come with InterSense tracker support built in. So first you have to build the SSR with InterSense tracker support yourself or ask someone to do it for you.
 
-If you are using an USB-to-Serial interface with your tracker, you need to install drivers for that.
-These seem to work fine for the interface made by InterSense: http://www.ftdichip.com/Drivers/VCP.htm
+If you are using a USB-to-Serial interface with your tracker, you need to install drivers for that.
+This seems to work fine for the interface made by InterSense: http://www.ftdichip.com/Drivers/VCP.htm
 
 To check if the system sees the tracker do:
 
@@ -106,7 +106,7 @@ It's recommended to use the config file aproach - best use a global config file.
 
 ### Running with Razor AHRS tracker support
 
-If you happen not to own a Polhemus or InterSense tracker to do your head-tracking, an alternative would be to use our DIY low-cost Razor AHRS tracker.
+If you happen not to own a Polhemus or InterSense tracker to do your head-tracking, an alternative would be to use our DIY low-cost .
 
 If you have Arduino installed on you machine, FTDI drivers will be there too. Otherwise get the driver from http://www.ftdichip.com/Drivers/VCP.htm
 

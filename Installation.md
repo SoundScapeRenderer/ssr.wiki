@@ -10,6 +10,6 @@ But don't worry, with these instructions it _should_ be easy!
 
 ### [Mac OS X](Mac OS X Installation)
 
-### <a id="deg"></a> Others
+###  [Others](https://github.com/SoundScapeRenderer/ssr/wiki/Mac-OS-X-Installation#others)
 
 We didn't try any other operating systems, but if you did, feel free to edit this Wiki-page or drop us a note at ssr@spatialaudio.net.

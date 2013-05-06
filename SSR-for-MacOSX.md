@@ -136,4 +136,8 @@ The following is an overview of instructions on how and what to set up to build 
 
 #### XCode
 
+Tested with version 3.2.6.
+
 Can be downloaded from http://developer.apple.com/, but you have to register as developer first. It's maybe easier to install an older XCode from an OS X install DVD (there is something called "Optional Installs") and run an update afterwards.
+
+#### MacPorts

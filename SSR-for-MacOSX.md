@@ -130,4 +130,6 @@ It's recommended to use the config file aproach - best use a global [config file
 
 ## Building the SSR on Mac OS X
 
-The following is an overview of instructions of how and what to set up to build the SSR for Mac OS X. Currently building is supported on OS X Snow Leopard (10.6.x) and its tested with 10.6.6 and 10.6.7. 
+The following is an overview of instructions on how and what to set up to build the SSR for Mac OS X. Currently building is supported on OS X Snow Leopard (10.6.x) and its tested with 10.6.6 and 10.6.7.
+
+#### What to install first ? 

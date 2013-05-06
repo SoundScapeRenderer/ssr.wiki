@@ -182,3 +182,15 @@ Ports are installed using
 Because ports are compiled locally it may take several hours to install all ports. Issuing one command to install all ports might be more convenient:
 
       sudo sh -c "port install autoconf && port install automake && port install pkgconfig && port install     libsndfile && port install fftw-3-single && port install qt4-mac && port install boost && port install libxml2" 
+
+#### Ecasound
+
+Tested with version 2.7.2
+
+Download from http://www.eca.cx/ecasound/
+
+In Terminal go into the unpacked ecasound folder and do:
+
+   ./configure
+   make
+   sudo make install

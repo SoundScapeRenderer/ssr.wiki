@@ -1,5 +1,7 @@
 # Installation Instructions for the SoundScape Renderer
 
+[mathias](#degol)
+
 The SoundScape Renderer (SSR) can be used on systems running GNU/Linux and on Mac OS X. You may also be able to run it on other Unix-like operating systems, but we never tried.
 For Mac OS X we provide a pre-compiled app-bundle and for GNU/Linux you have to (and for Mac OS X you can) compile the SSR from the source code.
 But don't worry, with these instructions it _should_ be easy!
@@ -50,7 +52,7 @@ Once you downloaded the so-called _tarball_ (a file which ends in `.tar.gz`), un
 
 Of course, `x`, `y` and `z` should be replaced by the actual version number. If you are new to Unix-like operating systems, you should try _shell completion_: just start typing the beginning of the command (e.g. `tar xvzf ssr`) and hit the _Tab_-key. Wow, the whole file name gets completed!
 
-### Compiling
+###<a id="degol"></a> Compiling
 
 Before actually compiling, you have to run
 

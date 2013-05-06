@@ -4,9 +4,9 @@ The SoundScape Renderer (SSR) is a tool for real-time spatial audio reproduction
 
 1. [[Installation]]
 
-  1. GNU/Linux
-  1. Mac OS X
-  1. Others
+  1. [GNU/Linux](#gnu)
+  1. [Mac OS X](#mac)
+  1. [Others](#others)
       
 1. [[Compiling from the Git repository]]
 
@@ -21,7 +21,7 @@ The SoundScape Renderer (SSR) can be used on systems running GNU/Linux and on Ma
 For Mac OS X we provide a pre-compiled app-bundle and for GNU/Linux you have to (and for Mac OS X you can) compile the SSR from the source code.
 But don't worry, with these instructions it _should_ be easy!
 
-## GNU/Linux
+##<a id="gnu"></a> GNU/Linux
 
 The build process is fairly straightforward if you are used to GNU software. It basically consists of three steps:
 
@@ -91,7 +91,7 @@ To be really useful, the SSR should be installed on the system with the command
 On some systems you need root privileges for this step. However, it's easier if you set up your system to be able to do it as a normal user. On Debian, it's enough to add your username to the `staff` group. Just run this command (as root or using `sudo`): `adduser myuser staff` (replacing `myuser` by your actual user name).
 On other systems you may try something like this (again, as root or using `sudo`): `chown myuser:myuser /usr/local -R` (again, replacing `myuser` by your user name).
 
-## Mac OS X
+##<a id="mac"></a> Mac OS X
 
 ### App Bundle
 
@@ -114,6 +114,6 @@ The rest: _TODO_
 
 For now, have a look there: http://dev.qu.tu-berlin.de/projects/ssr/wiki/SSR_for_MacOSX
 
-## <a id="deg"></a> Others
+## <a id="others"></a> Others
 
 We didn't try any other operating systems, but if you did, feel free to edit this Wiki-page or drop us a note at ssr@spatialaudio.net.

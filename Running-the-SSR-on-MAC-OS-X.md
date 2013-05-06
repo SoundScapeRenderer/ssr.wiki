@@ -127,4 +127,4 @@ Add these lines to a config file:
 
      TRACKER = intersense
      TRACKER_PORTS = /dev/tty.usbserial-XXXXXXXX
-It's recommended to use the config file aproach - best use a global config file.
+It's recommended to use the config file aproach - best use a global [config file](https://dev.qu.tu-berlin.de/projects/ssr/wiki/SSR_for_MacOSX#Config-Files).

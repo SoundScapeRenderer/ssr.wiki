@@ -191,6 +191,8 @@ Download from http://www.eca.cx/ecasound/
 
 In Terminal go into the unpacked ecasound folder and do:
 
-   ./configure
-   make
-   sudo make install
+     ./configure
+
+      make
+
+      sudo make install

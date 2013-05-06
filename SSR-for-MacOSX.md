@@ -174,3 +174,11 @@ These ports have to be installed (dependencies are installed automatically)
 * qt4-mac
 * boost
 * libxml2
+
+Ports are installed using
+
+      sudo port install <portname>
+
+Because ports are compiled locally it may take several hours to install all ports. Issuing one command to install all ports might be more convenient:
+
+      sudo sh -c "port install autoconf && port install automake && port install pkgconfig && port install     libsndfile && port install fftw-3-single && port install qt4-mac && port install boost && port install libxml2" 

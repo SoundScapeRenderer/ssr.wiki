@@ -2,4 +2,4 @@
 
 link to something: 
 
-[from source](Installation#compiling)
+[from source](Installation/#compiling)

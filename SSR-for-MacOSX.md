@@ -132,4 +132,8 @@ It's recommended to use the config file aproach - best use a global [config file
 
 The following is an overview of instructions on how and what to set up to build the SSR for Mac OS X. Currently building is supported on OS X Snow Leopard (10.6.x) and its tested with 10.6.6 and 10.6.7.
 
-#### What to install first ? 
+### What to install first ?
+
+#### XCode
+
+Can be downloaded from http://developer.apple.com/, but you have to register as developer first. It's maybe easier to install an older XCode from an OS X install DVD (there is something called "Optional Installs") and run an update afterwards.

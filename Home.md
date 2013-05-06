@@ -40,4 +40,4 @@ The SoundScape Renderer (SSR) is a tool for real-time spatial audio reproduction
           * Installing Ecasound
           * Installing JackOSX
 
-1. [Known Issues](Known Issues)
+1. [Known Issues](https://github.com/SoundScapeRenderer/ssr/wiki/Known-Issues#current-issues)

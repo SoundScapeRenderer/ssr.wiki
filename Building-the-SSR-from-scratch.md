@@ -117,3 +117,5 @@ Then build like described [above](https://github.com/SoundScapeRenderer/ssr/wiki
 
 
        ./configure JACK_LIBS="-L/usr/local/lib -ljack" JACK_CFLAGS=-I/usr/local/include/jack CPPFLAGS=-I/usr/local/include/intersense make
+
+For some strange reason the full path of libisense.dylib is not written to the header of the binary. So if you configure with --enable-app-bundle and then do make dmg to build an .app bundle, a tool called dylibbundler will ask you to enter its path (/usr/local/lib) several times.

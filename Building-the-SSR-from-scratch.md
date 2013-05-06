@@ -18,5 +18,5 @@ You can pass arguments to the SSR the same way you would do it on Linux, have a 
 
 2) If you want to build a clickable .app bundle and wrap it into a .dmg image, you can build the SSR OSX-style:
 
-    ./configure JACK_LIBS="-L/usr/local/lib -ljack" JACK_CFLAGS=-I/usr/local/include/jack --enable-app-          bundle
-   make dmg
+     ./configure JACK_LIBS="-L/usr/local/lib -ljack" JACK_CFLAGS=-I/usr/local/include/jack --enable-app-              bundle
+     make dmg

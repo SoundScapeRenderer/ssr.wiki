@@ -15,7 +15,7 @@ To check the exact format of your WAV files, you can use sndfile-info (Debian pa
 
 If there is an error loading a specified audio file, the corresponding source is still created and (unexpectedly) connected to the first soundcard input channel.
 
-We believe this is a bug in the JACK system related to the API function jack_connect(): If the destination_port argument is an empty string, the function returns (correctly) with an error. However, if the source_port argument is an empty string, the port is connected to the first "system" port (or the first port at all, or who knows ...).
+We believe this is a bug in the JACK system related to the API function [jack_connect()](http://jackaudio.org/files/docs/html/group__PortFunctions.html): If the destination_port argument is an empty string, the function returns (correctly) with an error. However, if the source_port argument is an empty string, the port is connected to the first "system" port (or the first port at all, or who knows ...).
 And this is the case if the SSR cannot open a specified audio file.
 
 If you also think that's a bug, feel free to report it to the JACK developers.

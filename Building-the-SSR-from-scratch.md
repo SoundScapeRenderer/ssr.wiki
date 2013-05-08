@@ -1,6 +1,6 @@
 ## Building the SSR on Mac OS X
 
-The following is an overview of instructions on how and what to set up to build the SSR for Mac OS X. Currently building is supported on OS X Snow Leopard (10.6.x) and its tested with 10.6.6 and 10.6.7.
+The following is an overview of instructions on how and what to set up in building the SSR for Mac OS X. Currently building is supported on OS X Snow Leopard (10.6.x) and it's tested with 10.6.6 and 10.6.7.
 
 ### What to install first ?
 
@@ -8,7 +8,7 @@ The following is an overview of instructions on how and what to set up to build 
 
 Tested with version 3.2.6.
 
-Can be downloaded from http://developer.apple.com/, but you have to register as developer first. It's maybe easier to install an older XCode from an OS X install DVD (there is something called "Optional Installs") and run an update afterwards.
+Can be downloaded from http://developer.apple.com/, but you have to register as a developer first. Maybe it's easier to install an older XCode from an OS X install DVD (there is something called "Optional Installs") and run an update afterwards.
 
 #### MacPorts
 
@@ -49,7 +49,7 @@ Ports are installed using
 
       sudo port install <portname>
 
-Because ports are compiled locally it may take several hours to install all ports. Issuing one command to install all ports might be more convenient:
+Because ports are compiled locally, it may take several hours to install all ports. Issuing one command to install all ports might be more convenient:
 
       sudo sh -c "port install autoconf && port install automake && port install pkgconfig && port install     libsndfile && port install fftw-3-single && port install qt4-mac && port install boost && port install libxml2" 
 
@@ -69,6 +69,14 @@ In Terminal go into the unpacked ecasound folder and do:
 
 
 #### JackOSX
+
+Tested with version 0.87 (64 bit) which includes:
+
+* Jackdmp 1.9.6
+* JackRouter 0.9.3
+* JackPilot 1.7.0
+
+Download at http://www.jackosx.com/ and be sure to get the 64 bit version.
 
 ### Standard build
 

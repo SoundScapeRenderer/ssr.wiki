@@ -114,7 +114,7 @@ To check if the system sees the tracker do:
 
  `ls -l /dev/tty.usb*` This should give you something like /dev/tty.usbserial-A700eEhN.
 
-To make the SSR use these Razor AHRS tracker, you have two options:
+To make the SSR use this Razor AHRS tracker, you have two options:
 
 1.  Using the command line:
 

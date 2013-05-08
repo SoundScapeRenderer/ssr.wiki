@@ -1,6 +1,6 @@
 Welcome to the SSR wiki!
 
-The SoundScape Renderer (SSR) is a tool for real-time spatial audio reproduction providing a variety of rendering algorithms. It is available for GNU/Linux and MacOSX 10.6/10.7 and maybe it works on other UNIXes as well.
+The SoundScape Renderer (SSR) is a tool for real-time spatial audio reproduction, providing a variety of rendering algorithms. It is available for GNU/Linux and MacOSX 10.6/10.7, and maybe it works on other UNIXes as well.
 
 1. [[Installation]]
 
@@ -14,7 +14,7 @@ The SoundScape Renderer (SSR) is a tool for real-time spatial audio reproduction
   1. [Mac OS X](https://github.com/SoundScapeRenderer/ssr/wiki/Mac-OS-X-Installation)
       * App Bundle
       * JACK Issues
-      * Building from Source
+      * Building from the Source
 
   1. [Others](https://github.com/SoundScapeRenderer/ssr/wiki/Mac-OS-X-Installation#others)
       

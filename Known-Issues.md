@@ -1,4 +1,4 @@
-### Current Issues
+## Current Issues
 
 #### Only WAVE_FORMAT_PCM and WAVE_FORMAT_IEEE_FLOAT are supported.
 
@@ -30,7 +30,7 @@ We experienced this error on 64 bit systems with ecasound version 2.4.6.1 and 2.
 
 Please try to update to the newest ecasound and JACK versions.
 
-### Annoying Ecasound message
+#### Annoying Ecasound message
 
 You may have seen this message:
 
@@ -67,7 +67,7 @@ This can be done in the Settings dialog of qjackctl or with the command line opt
 
     jackd -n 3
 
-### Old Issues
+## Old Issues
 
 Following issues are no issues anymore in the current SSR version.
 
@@ -88,7 +88,7 @@ On MacOSX you'll need this instead:
 
    #include <OpenGL/glu.h>
 
-### Polhemus tracker does not operate with SSR
+#### Polhemus tracker does not operate with SSR
 
 This issue was resolved in version 0.3.3, where we changed the tracker selection. Use `--tracker=polhemus` and `--tracker=intersense` respectively. The serial port can be specified with `--tracker-port=/dev/ttyUSB0` (or similar)
 

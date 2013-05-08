@@ -51,11 +51,11 @@ To start the SSR using a different renderer module and skip the prompt for the s
 
     open -a SoundScapeRenderer --args "--binaural" 
 
-if you want to use another renderer you can write `--brs` for Binaural Room Synthesis or `--bpb` for Binaural Playback Renderer. For details of the types and commands, you can always see in command line by using `--help`
+If you want to use another renderer you can write `--brs` for Binaural Room Synthesis or `--bpb` for Binaural Playback Renderer. For details of the types and commands, you can always see in the command line by using `--help`
 
-The `--args` should always be remembered when using the Terminal in Mac IOS and the arguments should always be inclosed by "".
+The `--args` should always be remembered when using the Terminal in MacOSX  and the arguments should always be inclosed by "".
 
-To also load a scene do:
+To load a scene do:
 
      open -a SoundScapeRenderer --args "--binaural /absolute/path/to/scene" 
 
@@ -66,7 +66,7 @@ In addition to the config files in standard locations mentioned above, you can a
      open -a SoundScapeRenderer --args "--config=my_config_file.conf"
 
 
-When you want to record the output of the SSR and play it back again, you should always provide the .wav extension of the file name, along with the absolute path of your desired destination location for the file. As an example, if you want to run the SSR and record the out put to a file name output.wav, you would need the command given below:
+When you want to record the output of the SSR and play it back again, you should always provide the .wav extension of the file name, along with the absolute path of your desired destination location for the file. As an example, if you want to run the SSR and record the output to a file name output.wav, you would need the command given below:
 
      open -a SoundScapeRenderer --args "--record=/tmp/output.wav"
 

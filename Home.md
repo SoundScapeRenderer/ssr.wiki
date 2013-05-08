@@ -1,24 +1,5 @@
 The SoundScape Renderer (SSR) is a tool for real-time spatial audio reproduction, providing a variety of rendering algorithms. It is available for GNU/Linux and MacOSX 10.6/10.7, and maybe it works on other UNIXes as well.
 
-[[SSR-for-MacOSX#using-the-gui|bla]]
-[bla](SSR-for-MacOSX#using-the-gui)
-
-[[external link|http://sf.net]]
-
-
-haha
-
-[bla](SSR for MacOSX)
-
-haha2
-
-[[bla|SSR for MacOSX#using-the-gui]]
-
-[[bla|SSR for MacOSX#using the gui]]
-
-[[bla|SSR-for-MacOSX#using-the-gui]]
-
-
 1. [[Installation]]
 
   1. [GNU/Linux](https://github.com/SoundScapeRenderer/ssr/wiki/GNU-Linux)
@@ -27,7 +8,6 @@ haha2
       * Compiling
       * Installing
 
-
   1. [Mac OS X](https://github.com/SoundScapeRenderer/ssr/wiki/Mac-OS-X-Installation)
       * App Bundle
       * JACK Issues
@@ -35,7 +15,6 @@ haha2
 
   1. [Others](https://github.com/SoundScapeRenderer/ssr/wiki/Mac-OS-X-Installation#others)
       
-
 1. [[Compiling from the Git repository]]
 
 1. [[Configuration Files]]
@@ -52,7 +31,5 @@ haha2
           * Running with Razor AHRS tracker support
 
 1. [Building the SSR on Mac OS X](https://github.com/SoundScapeRenderer/ssr/wiki/Building-the-SSR-from-scratch)
-      
 
-                
 1. [Known Issues](https://github.com/SoundScapeRenderer/ssr/wiki/Known-Issues)

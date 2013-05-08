@@ -17,7 +17,9 @@ You'll also need JACK (http://jackosx.com/, be sure to get the 64 bit version).
 
 ### JACK Issues
 
-If you are using the freely available JACK from http://jackosx.com/, you may encounter problems when saving the preferences first time from any user. This can be dealt by logging to your system as an administrator and saving the first time preferences.From that on, the JACK can be started successfully from any user. Not doing so may result in a pop-up error message telling you the JACK could not be started. 
+If you are using the freely available JACK from http://jackosx.com/, you may encounter problems when saving the preferences for the first time.
+You may get a pop-up error message telling you that JACK could not be started. 
+This can be dealt with by logging on to your system as an administrator and saving the preferences there. From that on, the JACK can be started successfully from any user account.
 
 ### Building from Source
 

@@ -45,7 +45,7 @@ If not, you would have to specify the full path, i.e.:
 
     open /Applications/SoundScapeRenderer-0.3.1/SoundScapeRenderer.app
 
-The SSR starts with a prompt for renderer selection, with the default renderer set on the Binaural renderer. As mentioned above, on the section "Specifying more options on Config files", more options at the start up can be specified using the config file.
+The SSR starts with a prompt for renderer selection, with the default renderer set on the Binaural renderer. As mentioned above, on the section "[Specifying more options on Config files](https://github.com/SoundScapeRenderer/ssr/wiki/SSR-for-MacOSX#specifying-more-options-on-config-files)", more options at the start up can be specified using the config file.
 
 To start the SSR using a different renderer module and skip the prompt for the selection do:
 

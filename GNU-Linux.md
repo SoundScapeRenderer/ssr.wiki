@@ -1,5 +1,3 @@
-##<a id="gnu"></a> GNU/Linux
-
 If you are used to GNU software, the build process is fairly straightforward . It basically consists of three steps:
 
 1. `./configure`

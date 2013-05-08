@@ -32,7 +32,7 @@ The .app bundle is more convenient, but brings limitations when using the comman
 
 What can be done using config files, should be done using config files.
 
-Both the JACK and the SSR can be started on the Terminal line by using:
+Both the JACK and the SSR can be started on the command line by using:
 
     open -a JackPilot
     open -a SoundScapeRenderer

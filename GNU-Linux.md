@@ -1,6 +1,6 @@
 ##<a id="gnu"></a> GNU/Linux
 
-The build process is fairly straightforward if you are used to GNU software. It basically consists of three steps:
+If you are used to GNU software, the build process is fairly straightforward . It basically consists of three steps:
 
 1. `./configure`
 1. `make`

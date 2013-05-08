@@ -1,5 +1,3 @@
-## Current Issues
-
 #### Only WAVE_FORMAT_PCM and WAVE_FORMAT_IEEE_FLOAT are supported.
 
 Multi-channel WAV files would normally use the format WAVE_FORMAT_EXTENSIBLE, see http://www-mmsp.ece.mcgill.ca/documents/audioformats/wave/wave.html
@@ -67,7 +65,7 @@ This can be done in the Settings dialog of qjackctl or with the command line opt
 
     jackd -n 3
 
-## Old Issues
+# Old Issues
 
 Following issues are no issues anymore in the current SSR version.
 

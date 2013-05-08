@@ -1,4 +1,4 @@
-                   [[Home]]
+[[Home]]
 
 1. [[Installation]]                                                   
 

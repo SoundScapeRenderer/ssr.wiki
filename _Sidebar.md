@@ -1,4 +1,6 @@
-1. [[Installation]]
+                   [[Home]]
+
+1. [[Installation]]                                                   
 
   1. [GNU/Linux](https://github.com/SoundScapeRenderer/ssr/wiki/GNU-Linux)
       * Prerequisites

@@ -51,7 +51,10 @@ To start the SSR using a different renderer module and skip the prompt for the s
 
     open -a SoundScapeRenderer --args "--binaural" 
 
-If you want to use another renderer you can write `--brs` for Binaural Room Synthesis or `--bpb` for Binaural Playback Renderer. For details of the types and commands, you can always see in the command line by using `--help`
+Of course, instead of `--binaural`, you can also use any of the other available renderers (e.g. `--wfs` for *Wave Field Synthesis*).
+To see all available command line arguments:
+
+    open -a SoundScapeRenderer --args "--help" 
 
 The `--args` should always be remembered when using the Terminal in MacOSX  and the arguments should always be inclosed by "".
 

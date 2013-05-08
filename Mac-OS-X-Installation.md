@@ -30,7 +30,3 @@ To create an app bundle, use this command:
 The rest: _TODO_
 
 For now, have a look here: http://dev.qu.tu-berlin.de/projects/ssr/wiki/SSR_for_MacOSX
-
-## Others
-
-We didn't try any other operating systems, but if you did, feel free to edit this Wiki-page or drop us a note at ssr@spatialaudio.net

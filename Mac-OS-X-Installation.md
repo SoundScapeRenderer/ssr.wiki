@@ -1,4 +1,4 @@
-##<a id="mac"></a> Mac OS X
+##Mac OS X
 
 This assumes you are using the precompiled SSR App for OS X. If you want to build the SSR yourself, have a look at this [section](https://github.com/SoundScapeRenderer/ssr/wiki/Building-the-SSR-from-scratch#building-the-ssr-on-mac-os-x).
 

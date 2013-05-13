@@ -7,10 +7,10 @@
 
 [[Configuration Files]]
 
-[[Installing on Linux]]
+[[Installing on GNU/Linux]]
       
-[[Installing on OS X]]
+[[Installing on Mac OS X]]
 
 [[Compiling from the Git repository]]
 
-[[Known-Issues]]
+[[Known Issues]]

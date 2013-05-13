@@ -3,7 +3,7 @@
 
 [[Starting on linux]]
 
-[[Using the SSR on Mac OS X]]
+[[Starting on OS X]]
 
 [[Configuration Files]]
 

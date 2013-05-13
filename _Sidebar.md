@@ -3,16 +3,8 @@
 1. [[Installation]]                                                   
 
   1. [GNU/Linux](https://github.com/SoundScapeRenderer/ssr/wiki/GNU-Linux)
-      * Prerequisites
-      * Download the SSR
-      * Compiling
-      * Installing
-
-
-  1. [Mac OS X](https://github.com/SoundScapeRenderer/ssr/wiki/Mac-OS-X-Installation)
-      * App Bundle
-      * JACK Issues
-      * Building from Source
+    
+  1. [Mac OS X](https://github.com/SoundScapeRenderer/ssr/wiki/Mac-OS-X-Installation)   
 
   1. [Others](https://github.com/SoundScapeRenderer/ssr/wiki/Mac-OS-X-Installation#others)
       
@@ -21,19 +13,8 @@
 
 1. [[Configuration Files]]
 
-1. [[SSR for MacOSX]]
-
-       1. Starting the SSR
-          * Specifying more options on Config files
-
-       1. Using the GUI
-       1. Running via Command Line (Terminal)
-       1. Using a Head-Tracker
-          * Running with InterSense tracker support
-          * Running with Razor AHRS tracker support
+1. [[SSR for MacOSX]]    
 
 1. [Building the SSR on Mac OS X](https://github.com/SoundScapeRenderer/ssr/wiki/Building-the-SSR-from-scratch)
-      
-
-                
+                     
 1. [Known Issues](https://github.com/SoundScapeRenderer/ssr/wiki/Known-Issues)

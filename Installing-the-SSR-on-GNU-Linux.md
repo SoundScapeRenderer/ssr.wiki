@@ -49,7 +49,7 @@ Before actually compiling, you have to run
     ./configure
 
 This checks all dependencies and prepares the system for compilation. If there is an error message, check if you have installed all prerequisites (see above).
-If it still doesn't work, have a look at [[Configuring the Build Process]].
+If it still doesn't work, have a look at [[Building for GNU Linux|Compiling-from-the-Git-repository#building-for-gnu-linux]].
 If everything went smoothly, you can continue with the next step:
 
     make

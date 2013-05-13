@@ -64,7 +64,7 @@ But if you use a relative path instead of the absolute path, the file which cont
 
 ### Running with InterSense tracker support
 
-Due to copyright reasons, the SSR does not come with a built-in InterSense tracker support . So first you have to build the SSR with [[InterSense tracker support|https://github.com/SoundScapeRenderer/ssr/wiki/Building-the-SSR-from-scratch#build-with-intersense-tracker-support]] yourself or ask someone to do it for you.
+Due to copyright reasons, the SSR does not come with a built-in InterSense tracker support . So first you have to build the SSR with [[InterSense tracker support|Installing-on-OS-X#build-with-intersense-tracker-support]] yourself or ask someone to do it for you.
 
 If you are using a USB-to-Serial interface with your tracker, you need to install drivers for that.
 This seems to work fine for the interface made by InterSense: http://www.ftdichip.com/Drivers/VCP.htm
@@ -73,7 +73,7 @@ To check if the system sees the tracker do:
 
     ls -l /dev/tty.usb*
 
-On the MacBooks tested, the serial ports were called `dev/tty.usbserial-00001004 or /dev/tty.usbserial-00002006` depending on which USB port was used.
+On the MacBooks tested, the serial ports were called `dev/tty.usbserial-00001004` or `/dev/tty.usbserial-00002006` depending on which USB port was used.
 
 To make the SSR use the InterSense tracker with these ports, you have two options:
 

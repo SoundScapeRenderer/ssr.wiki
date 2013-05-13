@@ -1,4 +1,4 @@
-1. [[Home]]
+ [[Home]]
 
 1. [[Installing the SSR on GNU Linux]]
      

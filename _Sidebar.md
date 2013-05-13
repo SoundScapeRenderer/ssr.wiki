@@ -1,6 +1,6 @@
  [[Home]]
 
-1. [[Installing the SSR on GNU Linux]]
+1. [Installing the SSR on GNU Linux]
      
 1. [[Installing the SSR on Mac OS X]]   
 

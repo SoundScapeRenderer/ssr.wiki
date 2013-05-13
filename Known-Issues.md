@@ -69,7 +69,7 @@ This can be done in the Settings dialog of qjackctl or with the command line opt
 
 Following issues are no issues anymore in the current SSR version.
 
-#### SSR for MacOSX: qt_menu.nib not found
+#### SSR for Mac OS X: qt_menu.nib not found
 
 This was fixed in MacPorts, see https://trac.macports.org/ticket/37662
 Thanks to Chris Pike!
@@ -82,7 +82,7 @@ If the SSR refuses to compile, add this to the file `src/gui/qopenglplotter.h` (
 
    #include <GL/glu.h>
 
-On MacOSX you'll need this instead:
+On Mac OS X you'll need this instead:
 
    #include <OpenGL/glu.h>
 
@@ -104,7 +104,7 @@ To overcome this limitation, we provide two GUI variants:
    * traditional GUI, can be used up to Qt 4.6.x
    * floating control panel, should be used with Qt 4.7 and above
 
-The floating control panel is the default setting on MacOSX, for Linux it can be activated with:
+The floating control panel is the default setting on Mac OS X, for Linux it can be activated with:
 
     ./configure --enable-floating-control-panel
 

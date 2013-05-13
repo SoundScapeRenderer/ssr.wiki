@@ -1,7 +1,7 @@
  [[Home]]
 
 
-[[Using the SSR on Linux]]
+[[Starting on linux]]
 
 [[Using the SSR on Mac OS X]]
 

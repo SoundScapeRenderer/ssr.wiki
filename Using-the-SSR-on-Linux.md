@@ -1,6 +1,9 @@
+
+###Using the SSR with different audio clients
+
 This page contains some short description how to connect your own audio files with the SSR using different audio players.
 
-## VLC media player
+#### VLC media player
 How to connect the SSR in binaural playback mode with the own audio library using jack and vlc media player:
 
 After installing Jack and the SSR (with all needed components: _see_ [SSR Installation](https://github.com/SoundScapeRenderer/ssr/wiki/Installation))
@@ -35,8 +38,8 @@ it is necessary to install the vlc media player with its jack plugin (for exampl
 6.  Open an audio file in vlc and press play  
     
 
-## iTunes
+#### iTunes
 TODO
 
-## mPlayer
+#### mPlayer
 TODO 

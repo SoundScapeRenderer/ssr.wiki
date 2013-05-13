@@ -1,14 +1,16 @@
+
+
 The following is an overview of instructions on how and what to set up in building the SSR for Mac OS X. Currently building is supported on OS X Snow Leopard (10.6.x) and it's tested with 10.6.6 and 10.6.7.
 
-### What to install first ?
+#### What to install first ?
 
-#### XCode
+##### XCode
 
 Tested with version 3.2.6.
 
 Can be downloaded from http://developer.apple.com/, but you have to register as a developer first. Maybe it's easier to install an older XCode from an OS X install DVD (there is something called "Optional Installs") and run an update afterwards.
 
-#### MacPorts
+##### MacPorts
 
 Tested with version 1.9.2
 
@@ -32,7 +34,7 @@ And add a line
 
 Now save the file and try the selfupdate again.
 
-#### MacPorts ports
+##### MacPorts ports
 
 These ports have to be installed (dependencies are installed automatically)
 
@@ -51,7 +53,7 @@ Because ports are compiled locally, it may take several hours to install all por
 
       sudo sh -c "port install autoconf && port install automake && port install pkgconfig && port install     libsndfile && port install fftw-3-single && port install qt4-mac && port install boost && port install libxml2" 
 
-#### Ecasound
+##### Ecasound
 
 Tested with version 2.7.2
 
@@ -66,7 +68,7 @@ In Terminal go into the unpacked ecasound folder and do:
       sudo make install
 
 
-#### JackOSX
+##### JackOSX
 
 Tested with version 0.87 (64 bit) which includes:
 
@@ -76,7 +78,7 @@ Tested with version 0.87 (64 bit) which includes:
 
 Download at http://www.jackosx.com/ and be sure to get the 64 bit version.
 
-### Standard build
+#### Standard build
 
 Get the SSR Source tarball and unpack it where ever you wish, then open a Terminal window and cd into the newly created folder.
 
@@ -110,7 +112,7 @@ make dmg
 
 The resulting .dmg is output to the SSR source root folder. The .app bundle inside contains all non-system dynamic libraries needed by the SSR, except the Jack libs. So it should run on every OS X 10.6.x with Jack installed.
 
-### Build with InterSense tracker support
+#### Build with InterSense tracker support
 
 Tested with IntertiaCube3, software version 4.17
 

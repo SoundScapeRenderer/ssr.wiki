@@ -1,6 +1,6 @@
 TODO
 
-See [[Installing the SSR on GNU Linux]]
+See this[[Installing section|Installing the SSR on GNU Linux]]
 
 Extra dependencies:
 

@@ -7,9 +7,9 @@
 
 [[Configuration Files]]
 
-[[Installing the SSR on GNU Linux]]
+[[Installing Linux]]
       
-[[Installing the SSR on Mac OS X]]
+[[Installing on OS X]]
 
 [[Compiling from the Git repository]]
 

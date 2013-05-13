@@ -12,6 +12,8 @@
 
 1. [[Configuration Files]]
 
-1. [[Using the SSR on Mac OS X]]    
+1. [[Using the SSR on Mac OS X]]
+
+    [[Using the SSR on Linux]]
                     
 1. [Known Issues](https://github.com/SoundScapeRenderer/ssr/wiki/Known-Issues)

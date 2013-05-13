@@ -4,36 +4,3 @@ It was developed at the Quality and Usability Lab at TU Berlin (http://qu.tu-ber
 
 It is available for GNU/Linux and Mac OS X 10.6/10.7, and maybe it works on other UNIXes as well.
 
-1. [[Installation]]
-
-  1. [GNU/Linux](https://github.com/SoundScapeRenderer/ssr/wiki/GNU-Linux)
-      * Prerequisites
-      * Download the SSR
-      * Compiling
-      * Installing
-
-  1. [Mac OS X](https://github.com/SoundScapeRenderer/ssr/wiki/Mac-OS-X-Installation)
-      * App Bundle
-      * JACK Issues
-      * Building from the Source
-
-  1. [Others](https://github.com/SoundScapeRenderer/ssr/wiki/Mac-OS-X-Installation#others)
-      
-1. [[Compiling from the Git repository]]
-
-1. [[Configuration Files]]
-
-1. [[Using the SSR on Mac OS X]]
-
-       1. Starting the SSR
-          * Specifying more options on Config files
-
-       1. Using the GUI
-       1. Running via Command Line (Terminal)
-       1. Using a Head-Tracker
-          * Running with InterSense tracker support
-          * Running with Razor AHRS tracker support
-
-1. [Building the SSR on Mac OS X](https://github.com/SoundScapeRenderer/ssr/wiki/Building-the-SSR-from-scratch)
-
-1. [Known Issues](https://github.com/SoundScapeRenderer/ssr/wiki/Known-Issues)

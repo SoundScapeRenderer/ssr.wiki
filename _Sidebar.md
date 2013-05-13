@@ -1,7 +1,7 @@
  [[Home]]
 
 
-[[Starting on linux]]
+[[Starting on GNU/Linux]]
 
 [[Starting on OS X]]
 

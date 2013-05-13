@@ -42,11 +42,11 @@ You may have seen this message:
 You can totally ignore this, but if it bothers you, you can disable it easily by specifying the following line in `/etc/environment`:
 
 
-     ECASOUND=ecasound
+    ECASOUND=ecasound
 
-or, if you prefer, you can put this in your $HOME/.bashrc:
+or, if you prefer, you can put this in your `$HOME/.bashrc`:
 
-     export ECASOUND=ecasound
+    export ECASOUND=ecasound
 
 #### Segmentation Fault when Opening a Scene
 
@@ -54,7 +54,7 @@ This problem occured on some old SuSE systems.
 
 When you start the SSR with GUI, everything is alright at first. As soon as you open a scene, a segmentation fault arises. This is a problem in the interaction between Qt and OpenGL. As a workaround, comment the line
 
-     renderText(0.18f * scale, 0.13f * scale, 0.0f, source->name.c_str(), f);
+    renderText(0.18f * scale, 0.13f * scale, 0.0f, source->name.c_str(), f);
 
 in the file `src/gui/qopenglrenderer.cpp` and recompile the code. The consequence is that the names of the sound sources will not be displayed anymore.
 
@@ -80,11 +80,11 @@ This issue was resolved in version 0.3.4.
 Some newer distributions got more picky about the necessary #include commands.
 If the SSR refuses to compile, add this to the file `src/gui/qopenglplotter.h` (somewhere at the beginning):
 
-   #include <GL/glu.h>
+    #include <GL/glu.h>
 
 On Mac OS X you'll need this instead:
 
-   #include <OpenGL/glu.h>
+    #include <OpenGL/glu.h>
 
 #### Polhemus tracker does not operate with SSR
 
@@ -122,11 +122,11 @@ For now, this is the solution (see also the issue below):
 
 This is similar to the previous issue, this should be the solution:
 
-   ./configure LIBS=-lpthread
+    ./configure LIBS=-lpthread
 
 To avoid both errors, you can use the combination:
 
-   ./configure LIBS="-lGL -lpthread"
+    ./configure LIBS="-lGL -lpthread"
 
 #### Audio files with spaces
 

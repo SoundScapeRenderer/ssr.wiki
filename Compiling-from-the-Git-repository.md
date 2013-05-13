@@ -46,11 +46,11 @@ These ports have to be installed (dependencies are installed automatically)
 
 Ports are installed using
 
-      sudo port install <portname>
+    sudo port install <portname>
 
 Because ports are compiled locally, it may take several hours to install all ports. Issuing one command to install all ports might be more convenient:
 
-      sudo sh -c "port install autoconf && port install automake && port install pkgconfig && port install     libsndfile && port install fftw-3-single && port install qt4-mac && port install boost && port install libxml2" 
+    sudo sh -c "port install autoconf && port install automake && port install pkgconfig && port install     libsndfile && port install fftw-3-single && port install qt4-mac && port install boost && port install libxml2"
 
 ##### Ecasound
 
@@ -60,11 +60,9 @@ Download from http://www.eca.cx/ecasound/
 
 In Terminal go into the unpacked ecasound folder and do:
 
-     ./configure
-
-      make
-
-      sudo make install
+    ./configure
+    make
+    sudo make install
 
 
 ##### JackOSX
@@ -92,14 +90,14 @@ And run the SSR using the start script that comes with it:
 
     ./data/ssr.sh
 
-The binaries do not get wrapped in an .app bundle and nothing will be installed.
+The binaries do not get wrapped in an Application bundle and nothing will be installed.
 You can pass arguments to the SSR the same way you would do it on Linux, have a look at the Manual: https://dev.qu.tu-berlin.de/projects/ssr/files.
 
 2) If you want to build a clickable .app bundle and wrap it into a .dmg image, you can build the SSR Mac OS X-style:
 
- 
-   ./configure JACK_LIBS="-L/usr/local/lib -ljack" JACK_CFLAGS=-I/usr/local/include/jack --enable-app-bundle
-make dmg    
+
+    ./configure JACK_LIBS="-L/usr/local/lib -ljack" JACK_CFLAGS=-I/usr/local/include/jack --enable-app-bundle
+make dmg
 
 
 You can also name the .dmg:
@@ -117,10 +115,10 @@ Tested with IntertiaCube3, software version 4.17
 
 Get the SDK from http://www.intersense.com/. It should contain a dynamic library called libisense.dylib and two header files called isense.h and types.h.
 
-Put libisense.dylib into /usr/local/lib
-Put InterSense header files into /usr/local/include/intersense
+Put libisense.dylib into `/usr/local/lib`
+Put InterSense header files into `/usr/local/include/intersense`
 
-Then build like described [above](https://github.com/SoundScapeRenderer/ssr/wiki/Building-the-SSR-from-scratch#building-the-ssr-on-mac-os-x), but add CPPFLAGS=-I/usr/local/include/intersense to the configure parameters. So to build locally you would do:
+Then build like described [[above|#building-for-mac-os-x]], but add CPPFLAGS=-I/usr/local/include/intersense to the configure parameters. So to build locally you would do:
 
 
        ./configure JACK_LIBS="-L/usr/local/lib -ljack" JACK_CFLAGS=-I/usr/local/include/jack CPPFLAGS=-I/usr/local/include/intersense make

@@ -3,7 +3,7 @@
 
 [[Starting on GNU/Linux]]
 
-[[Starting on OS X]]
+[[Starting on Mac OS X]]
 
 [[Configuration Files]]
 

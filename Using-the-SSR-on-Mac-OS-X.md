@@ -10,21 +10,7 @@ When the SSR is started, a Terminal window displaying the standard SSR output is
 
 The SSR and JACK must have the same sampling rate, otherwise error will be generated.
 
-### Specifying more options on **Config files**
-
-After double-clicking on the SSR icon you can only select the renderer type, to specify more options (and there are many more!) you should use a config file.
-
-As a starting point, we're providing an example configuration file in `Extras/ssr.conf.example`, you can copy this to any of the locations given below and change the relevant settings.
-
-Configuration files are loaded in the following order, if certain options are specified more than once, the last occurence counts:
-
-1. `/Library/SoundScapeRenderer/ssr.conf`
-1. `/etc/ssr.conf`
-1. `$HOME/Library/SoundScapeRenderer/ssr.conf`
-1. `$HOME/.ssr/ssr.conf`
-1. the path(s) specified with the `--config` option(s)
-
-To see all (?) possible options, have a look at the file `data/ssr.conf.example`.
+More options can be specified by using the config file.The details of using the config file is described on the section [[Configuration Files]]
 
 ## Running via Command Line (Terminal)
 

@@ -59,7 +59,6 @@ When you want to record the output of the SSR and play it back again, you should
 
 But if you use a relative path instead of the absolute path, the file which contains the output of the SSR will be saved inside the directory of the SoundScape Renderer in the Applications folder.
 
-To learn more about other command line parameters, have a look at the manual: https://dev.qu.tu-berlin.de/projects/ssr/files
 
 ## Using a Head-Tracker
 

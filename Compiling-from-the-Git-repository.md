@@ -17,7 +17,7 @@ Download here: http://www.macports.org/
 
 Then open a terminal and do an initial ports tree update
 
-  sudo port selfupdate
+   sudo port selfupdate
 
 If that is not working it's most likely because the router won't let you use rsync. So we switch to http:
 

@@ -4,16 +4,16 @@ Multi-channel WAV files would normally use the format WAVE_FORMAT_EXTENSIBLE, se
 
 However, Ecasound doesn't know this format, that's why we have to use one of the above mentioned formats, although for files with more than 2 channels this is not compliant to the WAV standard.
 
-To check the exact format of your WAV files, you can use sndfile-info (Debian package sndfile-programs), and to convert your files, you can use for example sox (Debian package sox) with the wavpcm option:
+To check the exact format of your WAV files, you can use sndfile-info (Debian package sndfile-programs), and to convert your files, you can use, for example, sox (Debian package sox) with the wavpcm option:
 
-     sox old.wav new.wavpcm
-     mv new.wavpcm new.wav
+    sox old.wav new.wavpcm
+    mv new.wavpcm new.wav
 
 #### If a file can't be loaded -> connection to live input
 
 If there is an error in loading a specified audio file, the corresponding source is still created and (unexpectedly) connected to the first soundcard input channel.
 
-We believe this is a bug in the JACK system related to the API function [jack_connect()](http://jackaudio.org/files/docs/html/group__PortFunctions.html): If the destination_port argument is an empty string, the function returns (correctly) with an error. However, if the source_port argument is an empty string, the port is connected to the first "system" port (or the first port at all, or who knows ...).
+We believe this is a bug in the JACK system related to the API function [[jack_connect()|http://jackaudio.org/files/docs/html/group__PortFunctions.html]]: If the destination_port argument is an empty string, the function returns (correctly) with an error. However, if the source_port argument is an empty string, the port is connected to the first "system" port (or the first port at all, or who knows ...).
 And this is the case if the SSR cannot open a specified audio file.
 
 If you also think that's a bug, feel free to report it to the JACK developers.

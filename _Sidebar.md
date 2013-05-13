@@ -1,15 +1,15 @@
  [[Home]]
 
-* [[Installing the SSR on GNU Linux]]
-*      
-* [[Installing the SSR on Mac OS X]]   
+[[Installing the SSR on GNU Linux]]
+      
+[[Installing the SSR on Mac OS X]]   
 
-* [[Compiling from the Git repository]]
+[[Compiling from the Git repository]]
 
-* [[Using the SSR on Linux]]
+[[Using the SSR on Linux]]
 
-* [[Using the SSR on Mac OS X]]
+[[Using the SSR on Mac OS X]]
 
-* [[Configuration Files]]
-*                    
-* [[Known-Issues]]
+[[Configuration Files]]
+                    
+[[Known-Issues]]

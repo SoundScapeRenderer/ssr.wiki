@@ -118,10 +118,10 @@ Get the SDK from http://www.intersense.com/. It should contain a dynamic library
 Put libisense.dylib into `/usr/local/lib`
 Put InterSense header files into `/usr/local/include/intersense`
 
-Then build like described [[above|Compiling-from-the-Git-repository#building-for-mac-os-x]], but add CPPFLAGS=-I/usr/local/include/intersense to the configure parameters. So to build locally you would do:
+Then build like described [[above|Compiling-from-the-Git-repository#building-for-mac-os-x]], but add `CPPFLAGS=-I/usr/local/include/intersense` to the configure parameters. So to build locally you would do:
 
 
-       ./configure JACK_LIBS="-L/usr/local/lib -ljack" JACK_CFLAGS=-I/usr/local/include/jack CPPFLAGS=-I/usr/local/include/intersense make
+    ./configure JACK_LIBS="-L/usr/local/lib -ljack" JACK_CFLAGS=-I/usr/local/include/jack CPPFLAGS=-I/usr/local/include/intersense make
 
 For some strange reason the full path of libisense.dylib is not written to the header of the binary. So if you configure with --enable-app-bundle and then do make dmg to build an .app bundle, a tool called dylibbundler will ask you to enter its path (/usr/local/lib) several times.
 

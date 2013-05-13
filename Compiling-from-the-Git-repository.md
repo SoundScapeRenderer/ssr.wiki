@@ -104,7 +104,7 @@ You can also name the .dmg:
 
 
     ./configure JACK_LIBS="-L/usr/local/lib -ljack" JACK_CFLAGS=-I/usr/local/include/jack --enable-app-bundle="SoundScapeRenderer-0.3.1-MacOSX-10.6-64bit.dmg" 
-make dmg
+    make dmg
 
 
 The resulting .dmg is output to the SSR source root folder. The .app bundle inside contains all non-system dynamic libraries needed by the SSR, except the Jack libs. So it should run on every Mac OS X 10.6.x with Jack installed.

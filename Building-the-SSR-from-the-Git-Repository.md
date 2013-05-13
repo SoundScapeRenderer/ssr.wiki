@@ -1,5 +1,4 @@
-
-
+### Building for Mac OS X
 The following is an overview of instructions on how and what to set up in building the SSR for Mac OS X. Currently building is supported on OS X Snow Leopard (10.6.x) and it's tested with 10.6.6 and 10.6.7.
 
 #### What to install first ?

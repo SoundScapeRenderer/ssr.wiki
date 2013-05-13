@@ -2,7 +2,7 @@
 
 1. [[Installation]]                                                   
 
-  1. [GNU/Linux](https://github.com/SoundScapeRenderer/ssr/wiki/GNU-Linux)
+  1. [[Installing the SSR on GNU Linux]]
     
   1. [Mac OS X](https://github.com/SoundScapeRenderer/ssr/wiki/Mac-OS-X-Installation)   
 

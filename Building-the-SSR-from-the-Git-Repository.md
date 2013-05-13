@@ -1,5 +1,5 @@
 ### Building for Mac OS X
-The following is an overview of instructions on how and what to set up in building the SSR for Mac OS X. Currently building is supported on OS X Snow Leopard (10.6.x) and it's tested with 10.6.6 and 10.6.7.
+The following is an overview of instructions on how and what to set up in building the SSR for Mac OS X. Currently building is supported on Mac OS X Snow Leopard (10.6.x) and it's tested with 10.6.6 and 10.6.7.
 
 #### What to install first ?
 
@@ -7,7 +7,7 @@ The following is an overview of instructions on how and what to set up in buildi
 
 Tested with version 3.2.6.
 
-Can be downloaded from http://developer.apple.com/, but you have to register as a developer first. Maybe it's easier to install an older XCode from an OS X install DVD (there is something called "Optional Installs") and run an update afterwards.
+Can be downloaded from http://developer.apple.com/, but you have to register as a developer first. Maybe it's easier to install an older XCode from Mac OS X install DVD (there is something called "Optional Installs") and run an update afterwards.
 
 ##### MacPorts
 
@@ -95,7 +95,7 @@ And run the SSR using the start script that comes with it:
 The binaries do not get wrapped in an .app bundle and nothing will be installed.
 You can pass arguments to the SSR the same way you would do it on Linux, have a look at the Manual: https://dev.qu.tu-berlin.de/projects/ssr/files.
 
-2) If you want to build a clickable .app bundle and wrap it into a .dmg image, you can build the SSR OSX-style:
+2) If you want to build a clickable .app bundle and wrap it into a .dmg image, you can build the SSR Mac OS X-style:
 
  
    ./configure JACK_LIBS="-L/usr/local/lib -ljack" JACK_CFLAGS=-I/usr/local/include/jack --enable-app-bundle
@@ -109,7 +109,7 @@ You can also name the .dmg:
 make dmg
 
 
-The resulting .dmg is output to the SSR source root folder. The .app bundle inside contains all non-system dynamic libraries needed by the SSR, except the Jack libs. So it should run on every OS X 10.6.x with Jack installed.
+The resulting .dmg is output to the SSR source root folder. The .app bundle inside contains all non-system dynamic libraries needed by the SSR, except the Jack libs. So it should run on every Mac OS X 10.6.x with Jack installed.
 
 #### Build with InterSense tracker support
 

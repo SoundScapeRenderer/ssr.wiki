@@ -118,7 +118,7 @@ Get the SDK from http://www.intersense.com/. It should contain a dynamic library
 Put libisense.dylib into `/usr/local/lib`
 Put InterSense header files into `/usr/local/include/intersense`
 
-Then build like described [[above|#building for mac os x]], but add CPPFLAGS=-I/usr/local/include/intersense to the configure parameters. So to build locally you would do:
+Then build like described [[above|#Building for Mac OS X]], but add CPPFLAGS=-I/usr/local/include/intersense to the configure parameters. So to build locally you would do:
 
 
        ./configure JACK_LIBS="-L/usr/local/lib -ljack" JACK_CFLAGS=-I/usr/local/include/jack CPPFLAGS=-I/usr/local/include/intersense make

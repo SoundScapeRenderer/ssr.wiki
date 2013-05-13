@@ -7,7 +7,7 @@
 
 [[Configuration Files]]
 
-[[Installing Linux]]
+[[Installing on Linux]]
       
 [[Installing on OS X]]
 

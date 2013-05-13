@@ -1,15 +1,15 @@
-This assumes you are using the precompiled SSR App for Mac OS X. If you want to build the SSR yourself, have a look at this [section](https://github.com/SoundScapeRenderer/ssr/wiki/Building-the-SSR-from-scratch#building-the-ssr-on-mac-os-x).
+This assumes you are using the precompiled SSR Application Bundle for Mac OS X. If you want to build the SSR yourself, have a look at this [[section|Compiling-from-the-Git-repository#building-for-mac-os-x]].
 
-### App Bundle
+### Application Bundle
 
 For now, there is only the old version (0.3.4) available:
 https://dev.qu.tu-berlin.de/attachments/download/1287/SoundScapeRenderer-0.3.4-MacOSX-10.6-10.7-64bit.dmg
 
 ### Installation
 
-The installation should be straightforward. Just double-click on the .dmg file and drag the SoundScapeRenderer-x.x.x folder to your Applications folder. Done.
+The installation should be straightforward. Just double-click on the .dmg file and drag the `SoundScapeRenderer-x.x.x` folder to your Applications folder. Done.
 
-The .app bundle can be placed anywhere, but spaces in path names might cause trouble, so it's better to avoid them. Another thing is that Mac OS X sort of adds apps placed in the `/Applications` folder to the environment, so lets assume you put the SSR there.
+The application bundle can be placed anywhere, but spaces in path names might cause trouble, so it's better to avoid them. Another thing is that Mac OS X sort of adds applications placed in the `/Applications` folder to the environment, so lets assume you put the SSR there.
 
 You'll also need JACK (http://jackosx.com/, be sure to get the 64 bit version).
 
@@ -25,7 +25,7 @@ Mostly, the build process is the same as for GNU/Linux.
 
 To create an app bundle, use this command:
 
-`./configure --enable-app-bundle`
+    ./configure --enable-app-bundle`
 
 The rest: _TODO_
 

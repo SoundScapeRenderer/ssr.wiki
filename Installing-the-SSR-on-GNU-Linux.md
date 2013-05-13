@@ -28,7 +28,7 @@ The following list is a list of packages which you should install with the packa
 * **jackd** or **jackd1** or **jackd2**
 * **pkg-config**
 
-If you want to use the code directly from the [SSR Git repository](http://github.com/SoundScapeRenderer/ssr), you'll need even more stuff; have a look at [[Compiling from-the Git repository|Compiling-from-the-Git-repository]].
+If you want to use the code directly from the [SSR Git repository](http://github.com/SoundScapeRenderer/ssr), you'll need even more stuff; have a look at [[Compiling from the Git repository|Compiling-from-the-Git-repository]].
 
 ### Download the SSR
 

@@ -19,7 +19,7 @@ The SoundScape Renderer (SSR) is a tool for real-time spatial audio reproduction
 
 1. [[Configuration Files]]
 
-1. [[SSR for Mac OS X]]
+1. [[Using the SSR on Mac OS X]]
 
        1. Starting the SSR
           * Specifying more options on Config files

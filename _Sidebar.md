@@ -13,7 +13,7 @@
 
 1. [[Configuration Files]]
 
-1. [[SSR for MacOSX]]    
+1. [[Using the SSR on Mac OS X]]    
 
 1. [Building the SSR on Mac OS X](https://github.com/SoundScapeRenderer/ssr/wiki/Building-the-SSR-from-scratch)
                      

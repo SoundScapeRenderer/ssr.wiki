@@ -105,7 +105,7 @@ To make the SSR use this Razor AHRS tracker, you have two options:
 
 1.  Using the command line:
 
-      open -a SoundScapeRenderer --args "--tracker=razor --tracker-port=/dev/tty.usbserial-XXXXXXXX" 
+        open -a SoundScapeRenderer --args "--tracker=razor --tracker-port=/dev/tty.usbserial-XXXXXXXX" 
 
 1.  Using config files:
 

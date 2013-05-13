@@ -1,18 +1,5 @@
 
 
-### Building for GNU Linux
-
-TODO
-
-See [[Installation]]
-
-Extra dependencies:
-
-* **libtool**
-* **automake**
-
-Run `./autogen.sh`.
-
 
 _TODO_
 

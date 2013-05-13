@@ -1,5 +1,4 @@
 
-###Using the SSR with different audio clients
 
 This page contains some short description how to connect your own audio files with the SSR using different audio players.
 

@@ -1,7 +1,7 @@
 ## Using the GUI
 
 1. Run the JackPilot and hit start.
-1. Double-click the `SoundScapeRenderer.app` icon, select the renderer type, and off you go!
+1. Double-click the SoundScape Renderer icon [[images/ssr_logo_mac.png|width=64px]], select the renderer type, and off you go!
 
 <!--  -->
 

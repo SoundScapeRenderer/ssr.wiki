@@ -84,8 +84,11 @@ In Terminal go into the unpacked ecasound folder and do:
 
     ./configure
     make
-    sudo make install
+    make install
 
+For the last step you need write access to `/usr/local`. If it doesn't work, use this instead:
+
+    sudo make install
 
 ##### JackOSX
 
@@ -112,6 +115,10 @@ You now have two options:
     ./configure
     make
     make install
+
+For the last step you need write access in `/usr/local`. If it doesn't work, use this instead:
+
+    sudo make install
 
 The binaries do not get wrapped in an Application bundle but they will be installed in `/usr/local/bin` and some files will be installed in `/usr/local/share/ssr`.
 You can pass arguments to the SSR the same way you would do it on Linux, have a look at the Manual: https://dev.qu.tu-berlin.de/projects/ssr/files.

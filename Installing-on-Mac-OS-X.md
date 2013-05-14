@@ -107,23 +107,19 @@ First of all you have to issue this command in order to find the installed JACK 
 
 You now have two options:
 
-1) If you want to build local binaries - i.e. for local developing/testing - you can build and run the SSR Linux-style:
+1) If you want to build and install in the Linux style:
 
-    ./configure JACK_LIBS="-L/usr/local/lib -ljack" JACK_CFLAGS=-I/usr/local/include/jack
+    ./configure
     make
+    make install
 
-And run the SSR using the start script that comes with it:
-
-    ./data/ssr.sh
-
-The binaries do not get wrapped in an Application bundle and nothing will be installed.
+The binaries do not get wrapped in an Application bundle but they will be installed in `/usr/local/bin` and some files will be installed in `/usr/local/share/ssr`.
 You can pass arguments to the SSR the same way you would do it on Linux, have a look at the Manual: https://dev.qu.tu-berlin.de/projects/ssr/files.
 
-2) If you want to build a clickable .app bundle and wrap it into a .dmg image, you can build the SSR Mac OS X-style:
+2) If you want to build a clickable application bundle and wrap it into a .dmg image, you can build the SSR in the Mac OS X style:
 
-
-    ./configure JACK_LIBS="-L/usr/local/lib -ljack" JACK_CFLAGS=-I/usr/local/include/jack --enable-app-bundle
-make dmg
+    ./configure --enable-app-bundle
+    make dmg
 
 
 You can also name the .dmg:

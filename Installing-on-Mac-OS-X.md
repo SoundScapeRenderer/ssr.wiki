@@ -99,7 +99,11 @@ Download at http://www.jackosx.com/ and be sure to get the 64 bit version.
 
 #### Standard build
 
-Get the SSR Source tarball and unpack it where ever you wish, then open a Terminal window and cd into the newly created folder.
+Get the SSR Source tarball and unpack it where ever you wish, then open a Terminal window and `cd` into the newly created folder.
+
+First of all you have to issue this command in order to find the installed JACK version:
+
+    export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig
 
 You now have two options:
 

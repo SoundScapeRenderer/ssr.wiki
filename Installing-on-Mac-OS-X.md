@@ -59,12 +59,12 @@ Now save the file and try the selfupdate again.
 
 These ports have to be installed (dependencies are installed automatically)
 
-* pkgconfig
-* libsndfile
-* fftw-3-single
-* qt4-mac
-* boost
-* libxml2
+* `pkgconfig`
+* `libsndfile`
+* `fftw-3-single`
+* `qt4-mac`
+* `boost`
+* `libxml2`
 
 Ports are installed using
 
@@ -72,7 +72,7 @@ Ports are installed using
 
 Because ports are compiled locally, it may take several hours to install all ports. Issuing one command to install all ports might be more convenient:
 
-    sudo sh -c "port install autoconf && port install automake && port install pkgconfig && port install     libsndfile && port install fftw-3-single && port install qt4-mac && port install boost && port install libxml2"
+    sudo sh -c "port install pkgconfig && port install libsndfile && port install fftw-3-single && port install qt4-mac && port install boost && port install libxml2"
 
 ##### Ecasound
 

@@ -7,7 +7,7 @@ https://dev.qu.tu-berlin.de/attachments/download/1287/SoundScapeRenderer-0.3.4-M
 
 ### Installation
 
-The installation should be straightforward. Just double-click on the .dmg file and drag the `SoundScapeRenderer-x.x.x` folder to your Applications folder. Done.
+The installation should be straightforward. Just double-click on the `.dmg` file and drag the `SoundScapeRenderer-x.x.x` folder to your Applications folder. Done.
 
 The application bundle can be placed anywhere, but spaces in path names might cause trouble, so it's better to avoid them. Another thing is that Mac OS X sort of adds applications placed in the `/Applications` folder to the environment, so lets assume you put the SSR there.
 
@@ -120,7 +120,7 @@ You can also name the `.dmg`:
     ./configure --enable-app-bundle="SoundScapeRenderer-0.3.1-MacOSX-10.6-64bit.dmg" 
     make dmg
 
-The resulting .dmg is output to the SSR source root folder. The .app bundle inside contains all non-system dynamic libraries needed by the SSR, except the Jack libs. So it should run on every Mac OS X 10.6.x with Jack installed.
+The resulting `.dmg` is output to the SSR source folder. The application bundle inside contains all non-system dynamic libraries needed by the SSR, except the JACK libs. So it should run on every Mac OS X 10.6.x with JACK installed.
 
 2) If you want to build and install in the *Linux* style:
 

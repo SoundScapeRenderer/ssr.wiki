@@ -133,6 +133,14 @@ For the last step you need write access in `/usr/local`. If it doesn't work, use
     sudo make install
 
 The binaries do not get wrapped in an Application bundle but they will be installed in `/usr/local/bin` and some files will be installed in `/usr/local/share/ssr`.
+If you want to remove all these file again, just do:
+
+    make uninstall
+
+or (if you used `sudo`before):
+
+    sudo make uninstall
+
 You can start the SSR and pass arguments to the SSR the same way you would do it on Linux, have a look at the Manual: https://dev.qu.tu-berlin.de/projects/ssr/files.
 
 #### Build with InterSense tracker support

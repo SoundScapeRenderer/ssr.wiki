@@ -8,3 +8,5 @@ Extra dependencies:
 * **automake**
 
 Run `./autogen.sh`.
+
+Additional macports: autoconf, automake

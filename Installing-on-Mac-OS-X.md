@@ -104,13 +104,25 @@ Download at http://www.jackosx.com/ and be sure to get the 64 bit version.
 
 Get the SSR Source tarball and unpack it where ever you wish, then open a Terminal window and `cd` into the newly created folder.
 
-First of all you have to issue this command in order to find the installed JACK version:
+First of all, you have to issue this command in order for `pkg-config`to find the installed JACK version:
 
     export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig
 
 You now have two options:
 
-1) If you want to build and install in the Linux style:
+1) If you want to build a clickable application bundle and wrap it into a `.dmg` image, you can build the SSR in the *Mac OS X* style:
+
+    ./configure --enable-app-bundle
+    make dmg
+
+You can also name the `.dmg`:
+
+    ./configure --enable-app-bundle="SoundScapeRenderer-0.3.1-MacOSX-10.6-64bit.dmg" 
+    make dmg
+
+The resulting .dmg is output to the SSR source root folder. The .app bundle inside contains all non-system dynamic libraries needed by the SSR, except the Jack libs. So it should run on every Mac OS X 10.6.x with Jack installed.
+
+2) If you want to build and install in the *Linux* style:
 
     ./configure
     make
@@ -121,22 +133,7 @@ For the last step you need write access in `/usr/local`. If it doesn't work, use
     sudo make install
 
 The binaries do not get wrapped in an Application bundle but they will be installed in `/usr/local/bin` and some files will be installed in `/usr/local/share/ssr`.
-You can pass arguments to the SSR the same way you would do it on Linux, have a look at the Manual: https://dev.qu.tu-berlin.de/projects/ssr/files.
-
-2) If you want to build a clickable application bundle and wrap it into a .dmg image, you can build the SSR in the Mac OS X style:
-
-    ./configure --enable-app-bundle
-    make dmg
-
-
-You can also name the .dmg:
-
-
-    ./configure JACK_LIBS="-L/usr/local/lib -ljack" JACK_CFLAGS=-I/usr/local/include/jack --enable-app-bundle="SoundScapeRenderer-0.3.1-MacOSX-10.6-64bit.dmg" 
-    make dmg
-
-
-The resulting .dmg is output to the SSR source root folder. The .app bundle inside contains all non-system dynamic libraries needed by the SSR, except the Jack libs. So it should run on every Mac OS X 10.6.x with Jack installed.
+You can start the SSR and pass arguments to the SSR the same way you would do it on Linux, have a look at the Manual: https://dev.qu.tu-berlin.de/projects/ssr/files.
 
 #### Build with InterSense tracker support
 

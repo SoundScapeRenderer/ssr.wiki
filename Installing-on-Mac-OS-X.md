@@ -2,7 +2,7 @@ This assumes you are using the precompiled SSR application bundle for Mac OS X. 
 
 ### Application Bundle
 
-For now, we are working at providing newer SSR downloads at http://spatialaudio.net/ssr
+For now, we are working on providing the latest version of the SSR for downloads at http://spatialaudio.net/ssr
 
 ### Installation
 

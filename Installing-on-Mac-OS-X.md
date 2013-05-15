@@ -10,7 +10,7 @@ The installation should be straightforward. Just double-click on the `.dmg` file
 
 The application bundle can be placed anywhere, but spaces in path names might cause trouble, so it's better to avoid them. Another thing is that Mac OS X sort of adds applications placed in the `/Applications` folder to the environment, so lets assume you put the SSR there.
 
-You'll also need JACK (http://jackosx.com/, be sure to get the 64 bit version).
+You'll also need [[JACK|http://jackosx.com/]], be sure to get the 64 bit version.
 
 ### JACK Issues
 

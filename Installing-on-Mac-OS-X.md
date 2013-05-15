@@ -2,8 +2,7 @@ This assumes you are using the precompiled SSR application bundle for Mac OS X. 
 
 ### Application Bundle
 
-For now, there is only the old version (0.3.4) available:
-https://dev.qu.tu-berlin.de/attachments/download/1287/SoundScapeRenderer-0.3.4-MacOSX-10.6-10.7-64bit.dmg
+For now, we are working at providing newer SSR downloads at http://spatialaudio.net/ssr
 
 ### Installation
 

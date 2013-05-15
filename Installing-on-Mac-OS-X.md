@@ -140,7 +140,7 @@ or (if you used `sudo`before):
 
     sudo make uninstall
 
-You can start the SSR and pass arguments to the SSR the same way you would do it on Linux, have a look at the Manual: https://dev.qu.tu-berlin.de/projects/ssr/files.
+You can start the SSR and pass arguments to the SSR the same way you would do it on Linux.
 
 #### Build with InterSense tracker support
 

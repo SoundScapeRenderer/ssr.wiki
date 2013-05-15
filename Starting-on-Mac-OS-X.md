@@ -92,7 +92,7 @@ It's recommended to use the config file aproach - best use a global config file.
 
 ### Running with Razor AHRS tracker support
 
-If you happen not to own a Polhemus or InterSense tracker to do your head-tracking, an alternative would be to use our DIY low-cost [Razor AHRS tracker](https://dev.qu.tu-berlin.de/projects/sf-razor-9dof-ahrs).
+If you happen not to own a Polhemus or InterSense tracker to do your head-tracking, an alternative would be to use our DIY low-cost [[Razor AHRS tracker|https://dev.qu.tu-berlin.de/projects/sf-razor-9dof-ahrs]].
 
 If you have Arduino installed on you machine, FTDI drivers will be there too. Otherwise get the driver from http://www.ftdichip.com/Drivers/VCP.htm
 
@@ -112,5 +112,5 @@ Add these lines to a config file:
 
     TRACKER = intersense
     TRACKER_PORTS = /dev/tty.usbserial-XXXXXXXX
-It's recommended to use the config file aproach - best use a global [[config file|https://github.com/SoundScapeRenderer/ssr/wiki/Configuration-Files]].
+It's recommended to use the config file aproach - best use a global [[config file|Configuration-Files]].
 

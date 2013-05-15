@@ -32,7 +32,7 @@ If you want to use the code directly from the [SSR Git repository](http://github
 
 ### Download the SSR
 
-Currently, the SSR is in a transitory phase between versions 0.3.4 and 0.4.0. You can find the older versions at http://dev.qu.tu-berlin.de/projects/ssr/files and a _preview_ version of the new stuff at http://github.com/SoundScapeRenderer/ssr/downloads.
+Currently, the SSR is in a transitory phase between versions 0.3.4 and 0.4.0. A _preview_ version of the new stuff is at http://github.com/SoundScapeRenderer/ssr/downloads.
 Sadly, the Github download section is deprecated and we are working at providing newer SSR downloads at http://spatialaudio.net/ssr.
 
 Once you downloaded the so-called _tarball_ (a file which ends in `.tar.gz`), unpack it and change to the newly created directory:

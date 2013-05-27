@@ -1,6 +1,6 @@
 TODO: description of the different ways to use the SSR on OSX
 
-[[Application Bundle bla|Installing on Mac OS X#Application Bundle]]
+[[Application Bundle|Installing on Mac OS X#application-bundle]]
 
 This assumes you are using the precompiled SSR application bundle for Mac OS X. If you want to build the SSR yourself, have a look at this [[section|Compiling-from-the-Git-repository#building-for-mac-os-x]].
 

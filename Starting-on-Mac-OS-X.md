@@ -3,10 +3,7 @@
 1. Run the JackPilot and hit start.
 1. Double-click the SoundScape Renderer icon [[images/ssr_logo_mac.png|width=64px]], select the renderer type, and off you go!
 
-<!--  -->
-
 When the SSR is started, a Terminal window displaying the standard SSR output is automatically opened. If the SSR closes with an error, it remains open for you to inspect the error messages.
-
 
 The SSR and JACK must have the same sampling rate, otherwise error will be generated.
 
@@ -52,7 +49,6 @@ In addition to the config files in standard locations mentioned above, you can a
 
     open -a SoundScapeRenderer --args "--config=my_config_file.conf"
 
-
 When you want to record the output of the SSR and play it back again, you should always provide the .wav extension of the file name, along with the absolute path of your desired destination location for the file. As an example, if you want to run the SSR and record the output to a file name output.wav, you would need the command given below:
 
     open -a SoundScapeRenderer --args "--record=/tmp/output.wav"
@@ -77,18 +73,18 @@ On the MacBooks tested, the serial ports were called `/dev/tty.usbserial-0000100
 
 To make the SSR use the InterSense tracker with these ports, you have two options:
 
-1.  Using the command line (only one port can be specified):
+Using the command line (only one port can be specified):
 
     open -a SoundScapeRenderer --args "--tracker=intersense --tracker-port=/dev/tty.usbserial-XXXXXXXX"
 
-1.   Using config files:
+... or using config files:
 
 Add these lines to a config file (multiple ports can be specified):
 
     TRACKER = intersense
     TRACKER_PORTS = /dev/tty.usbserial-XXXXXXXX /dev/tty.usbserial-YYYYYYYY
-It's recommended to use the config file aproach - best use a global config file.
 
+It's recommended to use the config file aproach - best use a global config file.
 
 ### Running with Razor AHRS tracker support
 
@@ -104,11 +100,11 @@ This should give you something like `/dev/tty.usbserial-A700eEhN`.
 
 To make the SSR use this Razor AHRS tracker, you have two options:
 
-1.  Using the command line:
+Using the command line:
 
     open -a SoundScapeRenderer --args "--tracker=razor --tracker-port=/dev/tty.usbserial-XXXXXXXX" 
 
-1.  Using config files:
+... or using config files:
 
 Add these lines to a config file:
 

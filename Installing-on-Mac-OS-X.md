@@ -10,13 +10,7 @@ The installation should be straightforward. Just double-click on the `.dmg` file
 
 The application bundle can be placed anywhere, but spaces in path names might cause trouble, so it's better to avoid them. Another thing is that Mac OS X sort of adds applications placed in the `/Applications` folder to the environment, so lets assume you put the SSR there.
 
-You'll also need [[JACK|http://jackosx.com/]], be sure to get the 64 bit version.
-
-### JACK Issues
-
-If you are using the freely available JACK from http://jackosx.com/, you may encounter problems when saving the preferences for the first time.
-You may get a pop-up error message telling you that JACK could not be started. 
-This can be dealt with by logging on to your system as an administrator and saving the preferences there. From that on, the JACK can be started successfully from any user account.
+You'll also need the *JACK Audio Connection Kit* (JACK), be sure to get the 64-bit version from http://jackosx.com/.
 
 ### Building from Source
 

@@ -61,7 +61,7 @@ in the file `src/gui/qopenglrenderer.cpp` and recompile the code. The consequenc
 #### Choppy Sound on Cheap (On-Board) Sound Cards
 
 Sometimes JACK doesn't play well with those on-board sound cards. One possibility to improve this, is to increase the frames/period setting from the default 2 to a more generous 3.
-This can be done in the Settings dialog of qjackctl or with the command line option -n:
+This can be done in the Settings dialog of qjackctl or with the command line option `-n`:
 
     jackd -n 3
 

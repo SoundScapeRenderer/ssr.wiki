@@ -1,14 +1,14 @@
-TODO: description of the different ways to use the SSR on OSX
+TODO: description of the different ways to use the SSR on OSX:
 
-[[Application Bundle|Installing on Mac OS X#application-bundle]]
+[[Application Bundle|Installing-on-Mac-OS-X#application-bundle]]
 
-This assumes you are using the precompiled SSR application bundle for Mac OS X. If you want to build the SSR yourself, have a look at this [[section|Compiling-from-the-Git-repository#building-for-mac-os-x]].
+[[Building from Source|Installing-on-Mac-OS-X#building-from-source]]
 
-### Application Bundle
+## Application Bundle
 
-For now, we are working on providing the latest version of the SSR for downloads at http://spatialaudio.net/ssr.
+This assumes you are using the precompiled SSR application bundle for Mac OS X. If you want to build the SSR yourself, have a look at [[Building from Source|Installing-on-Mac-OS-X#building-from-source]].
 
-### Installation
+You can download the application bundle from http://spatialaudio.net/ssr.
 
 The installation should be straightforward. Just double-click on the `.dmg` file and drag the `SoundScapeRenderer-x.x.x` folder to your `Applications` folder. Done.
 
@@ -16,19 +16,19 @@ The application bundle can be placed anywhere, but spaces in path names might ca
 
 You'll also need the *JACK Audio Connection Kit* (JACK), be sure to get the 64-bit version from http://jackosx.com/.
 
-### Building from Source
+## Building from Source
 
 The following is an overview of instructions on how and what to set up in building the SSR for Mac OS X. Currently building is supported on Mac OS X Snow Leopard (10.6.x) and it's tested with 10.6.6 and 10.6.7.
 
-#### What to install first ?
+### What to install first ?
 
-##### XCode
+#### XCode
 
 Tested with version 3.2.6.
 
 Can be downloaded from http://developer.apple.com/, but you have to register as a developer first. Maybe it's easier to install an older XCode from Mac OS X install DVD (there is something called "Optional Installs") and run an update afterwards.
 
-##### MacPorts
+#### MacPorts
 
 Tested with version 1.9.2
 
@@ -71,7 +71,7 @@ Because ports are compiled locally, it may take several hours to install all por
 
     sudo sh -c "port install pkgconfig && port install libsndfile && port install fftw-3-single && port install qt4-mac && port install boost && port install libxml2"
 
-##### Ecasound
+#### Ecasound
 
 Tested with version 2.7.2
 
@@ -87,7 +87,7 @@ For the last step you need write access to `/usr/local`. If it doesn't work, use
 
     sudo make install
 
-##### JackOSX
+#### JackOSX
 
 Tested with version 0.87 (64 bit) which includes:
 
@@ -97,7 +97,7 @@ Tested with version 0.87 (64 bit) which includes:
 
 Download at http://www.jackosx.com/ and be sure to get the 64 bit version.
 
-#### Standard build
+### Standard build
 
 Get the SSR Source tarball and unpack it where ever you wish, then open a Terminal window and `cd` into the newly created folder.
 
@@ -140,7 +140,7 @@ or (if you used `sudo`before):
 
 You can start the SSR and pass arguments to the SSR the same way you would do it on Linux.
 
-#### Build with InterSense tracker support
+### Build with InterSense tracker support
 
 Tested with IntertiaCube3, software version 4.17
 
@@ -150,7 +150,6 @@ Put libisense.dylib into `/usr/local/lib`
 Put InterSense header files into `/usr/local/include/intersense`
 
 Then build like described [[above|Compiling-from-the-Git-repository#building-for-mac-os-x]], but add `CPPFLAGS=-I/usr/local/include/intersense` to the configure parameters. So to build locally you would do:
-
 
     ./configure JACK_LIBS="-L/usr/local/lib -ljack" JACK_CFLAGS=-I/usr/local/include/jack CPPFLAGS=-I/usr/local/include/intersense make
 

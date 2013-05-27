@@ -15,16 +15,15 @@ The application bundle is more convenient, but brings limitations when using the
 
 What can be done using configuration files, should be done using configuration files.
 
-Both the JACK and the SSR can be started on the command line by using:
+Both JACK and the SSR can be started on the command line by using:
 
     open -a JackPilot
     open -a SoundScapeRenderer
 
-
 If the SSR is placed in `/Applications` (or `$HOME/Applications`) and was run several times already, OS X should find it.
 If not, you would have to specify the full path, i.e.:
 
-    open /Applications/SoundScapeRenderer-0.3.1/SoundScapeRenderer.app
+    open /Applications/SoundScapeRenderer-0.4.0/SoundScapeRenderer.app
 
 The SSR starts with a prompt for renderer selection, with the default renderer set on the Binaural renderer. As mentioned above, on this [[section|Configuration-Files]], more options at the start up can be specified using the configuration file.
 
@@ -37,13 +36,17 @@ To see all available command line arguments:
 
     open -a SoundScapeRenderer --args "--help"
 
-The `--args` should always be remembered when using the Terminal in Mac OS X  and the arguments should always be inclosed by "".
-
 To load a scene do:
 
-    open -a SoundScapeRenderer --args "--binaural /absolute/path/to/scene"
+    open -a SoundScapeRenderer --args "--binaural /absolute/path/to/scene.asd"
 
-If the path name of the scene has spaces,then the spaces have to be escaped using backslashes!
+*Notice that the arguments have to be enclosed in ""!*
+
+To load a scene that has spaces in its path name do:
+
+open -a SoundScapeRenderer --args "/path/to/file\ with\ spaces.asd"
+
+*Spaces have to be escaped using backslashes!*
 
 In addition to the config files in standard locations mentioned above, you can also specify a config file on the command line:
 

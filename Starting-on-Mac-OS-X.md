@@ -44,7 +44,7 @@ To load a scene do:
 
 To load a scene that has spaces in its path name do:
 
-open -a SoundScapeRenderer --args "/path/to/file\ with\ spaces.asd"
+    open -a SoundScapeRenderer --args "/path/to/file\ with\ spaces.asd"
 
 *Spaces have to be escaped using backslashes!*
 

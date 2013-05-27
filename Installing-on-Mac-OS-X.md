@@ -1,3 +1,7 @@
+TODO: description of the different ways to use the SSR on OSX
+
+[[Application Bundle bla|Installing on Mac OS X#Application Bundle]]
+
 This assumes you are using the precompiled SSR application bundle for Mac OS X. If you want to build the SSR yourself, have a look at this [[section|Compiling-from-the-Git-repository#building-for-mac-os-x]].
 
 ### Application Bundle
@@ -8,7 +12,7 @@ For now, we are working on providing the latest version of the SSR for downloads
 
 The installation should be straightforward. Just double-click on the `.dmg` file and drag the `SoundScapeRenderer-x.x.x` folder to your `Applications` folder. Done.
 
-The application bundle can be placed anywhere, but spaces in path names might cause trouble, so it's better to avoid them. Another thing is that Mac OS X sort of adds applications placed in the `/Applications` folder to the environment, so lets assume you put the SSR there.
+The application bundle can be placed anywhere, but spaces in path names might cause trouble, so it's better to avoid them. Another thing is that Mac OS X sort of adds applications placed in the `/Applications` folder to the environment, so lets assume you put the SSR there (This also works for `$HOME/Applications`).
 
 You'll also need the *JACK Audio Connection Kit* (JACK), be sure to get the 64-bit version from http://jackosx.com/.
 

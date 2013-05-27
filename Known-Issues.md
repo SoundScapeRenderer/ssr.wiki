@@ -77,7 +77,7 @@ Thanks to Chris Pike!
 #### Compilation Error on Ubuntu and Archlinux
 
 This issue was resolved in version 0.3.4.
-Some newer distributions got more picky about the necessary #include commands.
+Some newer distributions got more picky about the necessary `#include` commands.
 If the SSR refuses to compile, add this to the file `src/gui/qopenglplotter.h` (somewhere at the beginning):
 
     #include <GL/glu.h>

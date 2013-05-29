@@ -85,6 +85,7 @@ In Terminal go into the unpacked ecasound folder and do:
 When the `configure` script is finished, check if *libsndfile* and *libsamplerate* are enabled.
 It should look something like that:
 
+    ...
     -----------------------------------------------------------------
     Following features were selected:
     ...
@@ -94,6 +95,7 @@ It should look something like that:
     Libsamplerate support   yes
     ...
     -----------------------------------------------------------------
+    ...
 
 If not, check that all MacPort packages mentioned above are installed.
 If everything looks OK, continue with:

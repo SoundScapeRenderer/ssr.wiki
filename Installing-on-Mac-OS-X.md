@@ -173,4 +173,4 @@ Then build like described above, but add `CPPFLAGS=-I/usr/local/include/intersen
     export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig
     ./configure CPPFLAGS=-I/usr/local/include/intersense
 
-For some strange reason the full path of libisense.dylib is not written to the header of the binary. So if you configure with --enable-app-bundle and then do make dmg to build an .app bundle, a tool called dylibbundler will ask you to enter its path (/usr/local/lib) several times.
+For some strange reason the full path of `libisense.dylib` is not written to the header of the binary. So if you configure with `--enable-app-bundle` and then do `make dmg` to build an application bundle, a tool called `dylibbundler` will ask you to enter its path (`/usr/local/lib`) several times.

@@ -82,7 +82,7 @@ In Terminal go into the unpacked ecasound folder and do:
 
     ./configure CPPFLAGS=-I/opt/local/include LIBS=-L/opt/local/lib
 
-When the `configure` script is finished, check if *libsndfile* and *libsamplerate* are enables.
+When the `configure` script is finished, check if *libsndfile* and *libsamplerate* are enabled.
 It should look something like that:
 
     -----------------------------------------------------------------

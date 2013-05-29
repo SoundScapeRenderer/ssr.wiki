@@ -58,6 +58,7 @@ These ports have to be installed (dependencies are installed automatically)
 
 * `pkgconfig`
 * `libsndfile`
+* `libsamplerate`
 * `fftw-3-single`
 * `qt4-mac`
 * `boost`
@@ -69,17 +70,34 @@ Ports are installed using
 
 Because ports are compiled locally, it may take several hours to install all ports. Issuing one command to install all ports might be more convenient:
 
-    sudo sh -c "port install pkgconfig && port install libsndfile && port install fftw-3-single && port install qt4-mac && port install boost && port install libxml2"
+    sudo sh -c "port install pkgconfig && port install libsndfile && port install libsamplerate && port install fftw-3-single && port install qt4-mac && port install boost && port install libxml2"
 
 #### Ecasound
 
-Tested with version 2.7.2
+Tested with versions 2.7.2 to 2.9.0
 
 Download from http://www.eca.cx/ecasound/
 
 In Terminal go into the unpacked ecasound folder and do:
 
-    ./configure
+    ./configure CPPFLAGS=-I/opt/local/include LIBS=-L/opt/local/lib
+
+When the `configure` script is finished, check if *libsndfile* and *libsamplerate* are enables.
+It should look something like that:
+
+    -----------------------------------------------------------------
+    Following features were selected:
+    ...
+    Libsndfile:             yes
+    ...
+    JACK support:           yes
+    Libsamplerate support   yes
+    ...
+    -----------------------------------------------------------------
+
+If not, check that all MacPort packages mentioned above are installed.
+If everything looks OK, continue with:
+
     make
     make install
 

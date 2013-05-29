@@ -74,7 +74,7 @@ Because ports are compiled locally, it may take several hours to install all por
 
 #### Ecasound
 
-Tested with versions 2.7.2 to 2.9.0
+Tested with version 2.7.2
 
 Download from http://www.eca.cx/ecasound/
 

@@ -164,12 +164,11 @@ You can start the SSR and pass arguments to the SSR the same way you would do it
 
 Tested with IntertiaCube3, software version 4.17
 
-Get the SDK from http://www.intersense.com/. It should contain a dynamic library called libisense.dylib and two header files called isense.h and types.h.
+Get the SDK from http://www.intersense.com/. It should contain a dynamic library called `libisense.dylib` and two header files called `isense.h` and `types.h`, respectively.
 
-Put libisense.dylib into `/usr/local/lib`
-Put InterSense header files into `/usr/local/include/intersense`
+Put `libisense.dylib` into `/usr/local/lib` and the header files into `/usr/local/include/intersense`.
 
-Then build like described above, but add `CPPFLAGS=-I/usr/local/include/intersense` to the configure parameters. So to build locally you would do:
+Then build like described above, but add `CPPFLAGS=-I/usr/local/include/intersense` to the configure parameters:
 
     export PKG_CONFIG_PATH=/usr/local/lib/pkgconfig
     ./configure CPPFLAGS=-I/usr/local/include/intersense

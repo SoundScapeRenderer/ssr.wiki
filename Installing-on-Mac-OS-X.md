@@ -72,6 +72,8 @@ Because ports are compiled locally, it may take several hours to install all por
 
     sudo sh -c "port install pkgconfig && port install libsndfile && port install libsamplerate && port install fftw-3-single && port install qt4-mac && port install boost && port install libxml2"
 
+As an alternative to MacPorts, it *may* also work with [[Homebrew|http://mxcl.github.io/homebrew/]] but we didn't try. If you did, tell us!
+
 #### Ecasound
 
 Tested with version 2.7.2

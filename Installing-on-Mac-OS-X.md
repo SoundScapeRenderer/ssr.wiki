@@ -80,6 +80,8 @@ Tested with version 2.7.2
 
 Download from http://www.eca.cx/ecasound/
 
+It didn't work with 2.9.0 for us, older versions can be found there: http://ecasound.seul.org/download/.
+
 In Terminal go into the unpacked ecasound folder and do:
 
     ./configure CPPFLAGS=-I/opt/local/include LIBS=-L/opt/local/lib

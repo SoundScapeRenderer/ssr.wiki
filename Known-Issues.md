@@ -24,7 +24,7 @@ make dmg
 ```
 
 In this example, `$PATH_TO_SSR_SOURCE` is the directory where you put the SSR source files.
-Instead of `/tmp` you can of course use something else, but with `\tmp` it should work on most systems out there.
+Instead of `/tmp` you can of course use something else, but with `/tmp` it should work on most systems out there.
 
 #### Only WAVE_FORMAT_PCM and WAVE_FORMAT_IEEE_FLOAT are supported.
 

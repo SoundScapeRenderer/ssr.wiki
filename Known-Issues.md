@@ -1,6 +1,6 @@
 #### `make dmg` on OSX chokes on symbolic links
 
-On some file system (e.g. network shares with ACLs) you might get some error like this:
+On some file system (e.g. network shares with ACLs) you might get an error like this:
 
 ```plain
 ... copy helper ... copy error (canceling): /Volumes/SoundScape Renderer ...

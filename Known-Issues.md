@@ -11,7 +11,7 @@ make: *** [dmg] Error 2
 ```
 
 This has something to do with symbolic links and the way how `hdiutil` handles them.
-If you get this error, just try to compile the SSR from a different location, e.g.:
+If you get this error, just try to compile the SSR from a different location. You can do this by either moving all the source files somewhere else, or by doing something like this:
 
 ```plain
 cd /tmp

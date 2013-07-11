@@ -134,11 +134,13 @@ You now have two options:
 1) If you want to build a clickable application bundle and wrap it into a `.dmg` image, you can build the SSR in the *Mac OS X* style:
 
     ./configure --enable-app-bundle
+    make
     make dmg
 
 You can also name the `.dmg`:
 
-    ./configure --enable-app-bundle="SoundScapeRenderer-0.3.1-MacOSX-10.6-64bit.dmg" 
+    ./configure --enable-app-bundle="SoundScapeRenderer-0.3.1-MacOSX-10.6-64bit.dmg"
+    make
     make dmg
 
 The resulting `.dmg` is output to the SSR source folder. The application bundle inside contains all non-system dynamic libraries needed by the SSR, except the JACK libs. So it should run on every Mac OS X 10.6.x with JACK installed.

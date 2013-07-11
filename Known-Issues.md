@@ -1,6 +1,6 @@
 #### `make dmg` on OSX chokes on symbolic links
 
-On some file system (e.g. network shares) you might get some error like this:
+On some file system (e.g. network shares with ACLs) you might get some error like this:
 
 ```plain
 ... copy helper ... copy error (canceling): /Volumes/SoundScape Renderer ...
@@ -25,6 +25,8 @@ make dmg
 
 In this example, `$PATH_TO_SSR_SOURCE` is the directory where you put the SSR source files.
 Instead of `/tmp` you can of course use something else, but with `/tmp` it should work on most systems out there.
+
+If you don't like this work-around, you may also try something with `fsaclctl`.
 
 #### Only WAVE_FORMAT_PCM and WAVE_FORMAT_IEEE_FLOAT are supported.
 

@@ -2,7 +2,7 @@
 
 On some file system (e.g. network shares) you might get some error like this:
 
-```
+```plain
 ... copy helper ... copy error (canceling): /Volumes/SoundScape Renderer ...
 ... Operation not supported ... could not access /Volumes/...
 hdiutil: create failed - Operation not supported
@@ -10,10 +10,10 @@ make[1]: *** [dmg] Error 1
 make: *** [dmg] Error 2
 ```
 
-This has something to do with symbolic links and whatnot.
+This has something to do with symbolic links and the way how `hdiutil` handles them.
 If you get this error, just try to compile the SSR from a different location, e.g.:
 
-```
+```plain
 cd /tmp
 mkdir ssr-bundle
 cd ssr-bundle

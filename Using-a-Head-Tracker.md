@@ -29,4 +29,4 @@ ssr-binaural --tracker=vrpn --tracker-port=MyFastrak@localhost
 ```
 
 If the tracker runs on a different computer, use its hostname (or IP address) instead of `localhost`.
-You can of course select your head tracker settings by means of [[Config Files]].
+You can of course select your head tracker settings by means of [[Configuration Files]].

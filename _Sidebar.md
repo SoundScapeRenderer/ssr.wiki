@@ -1,11 +1,12 @@
- [[Home]]
-
+[[Home]]
 
 [[Starting on GNU/Linux]]
 
 [[Starting on Mac OS X]]
 
 [[Configuration Files]]
+
+[[Using a Head Tracker]]
 
 [[Installing on GNU/Linux]]
       

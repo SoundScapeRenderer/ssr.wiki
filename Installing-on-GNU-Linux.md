@@ -16,7 +16,7 @@ The following list assumes you are using the _package manager_ of your (Debian-b
 The following list is a list of packages which you should install with the package manager of your choice (`apt-get`, `aptitude`, `synaptic`, ...):
 
 * **make**
-* **g++** (at least version 4.7) or **clang**
+* **g++** (at least version 4.7.3) or **clang**
 * **libboost-systemx.xx-dev** / **libboost-system-dev** and **libboost-threadx.xx-dev** / **libboost-thread-dev** (at least version 1.35)
 * **libqt4-dev** and **libqt4-opengl-dev** (at least version 4.2.2)
 * **libecasoundc2.2-dev** or **libecasoundc-dev**

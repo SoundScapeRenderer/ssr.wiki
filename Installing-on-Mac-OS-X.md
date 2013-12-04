@@ -111,6 +111,16 @@ For the last step you need write access to `/usr/local`. If it doesn't work, use
 
     sudo make install
 
+##### Ecasound -- git version
+
+*Note:* if you successfully installed Ecasound 2.7.2, you *don't* need this!
+
+If you want to use the newest Ecasound version from their git repository (http://ecasound.seul.org/ecasound.git), you can try this:
+
+    ./configure CXX="clang++ -stdlib=libstdc++"
+
+Note, however, that you will have to use the same options when configuring the SSR.
+
 #### JackOSX
 
 Tested with version 0.87 (64 bit) which includes:

@@ -115,7 +115,7 @@ For the last step you need write access to `/usr/local`. If it doesn't work, use
 
 *Note:* if you successfully installed Ecasound 2.7.2, you *don't* need this!
 
-If you want to use the newest Ecasound version from their git repository (http://ecasound.seul.org/ecasound.git), you can try this:
+If you want to use the newest Ecasound version from their git repository (http://ecasound.seul.org/ecasound.git) with OS X 10.9 (Mavericks), you can try this:
 
     ./configure CXX="clang++ -stdlib=libstdc++"
 

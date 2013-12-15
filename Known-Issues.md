@@ -55,7 +55,7 @@ There is a problem due to a special combination of ecasound and JACK versions on
     (ecasoundc_sa) Error='read() error', cmd='cs-connect' last_error='' cmd_cnt=6 last_cnt=5.
 
 We experienced this error on 64 bit systems with ecasound version 2.4.6.1 and 2.7.0 in combination with JACK version 0.118.0.
-A similar error occured on Mac OS X with ecasound version 2.7.2 and JackOSX version 0.89.
+A similar error occured on Mac OS X with ecasound version 2.7.2 and JackOSX version 0.89 (with Jackdmp 1.9.8).
 
 Please try to update to the newest ecasound and JACK versions.
 

@@ -117,9 +117,9 @@ For the last step you need write access to `/usr/local`. If it doesn't work, use
 
 If you want to use the newest Ecasound version from their git repository (http://ecasound.seul.org/ecasound.git) with OS X 10.9 (Mavericks), you can try this:
 
-    ./configure CXX="clang++ -stdlib=libstdc++"
+    ./configure CXX="clang++ -stdlib=libc++" CPPFLAGS=-D_DARWIN_C_SOURCE
 
-Note, however, that you will have to use the same options when configuring the SSR.
+Note, however, that you will have to use the same `-stdlib` options when configuring the SSR.
 
 #### JackOSX
 

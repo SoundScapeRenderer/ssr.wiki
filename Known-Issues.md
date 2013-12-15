@@ -1,4 +1,4 @@
-#### `make dmg` on OSX chokes on symbolic links
+#### `make dmg` on Mac OS X chokes on symbolic links
 
 On some file system (e.g. network shares with ACLs) you might get an error like this:
 

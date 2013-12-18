@@ -50,6 +50,12 @@ Before actually compiling, you have to run
 
 This checks all dependencies and prepares the system for compilation. If there is an error message, check if you have installed all prerequisites (see above).
 If it still doesn't work, have a look at [[Building for GNU Linux|Compiling-from-the-Git-repository#building-for-gnu-linux]].
+
+On some Ubuntu systems, you might have to specify the directory for the Boost libraries:
+
+    export BOOST_LIB_DIR=/usr/lib/x86_64-linux-gnu
+    ./configure
+
 If everything went smoothly, you can continue with the next step:
 
     make

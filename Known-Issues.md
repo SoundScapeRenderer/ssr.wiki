@@ -113,6 +113,12 @@ install_name_tool -change /opt/local/Library/Frameworks/QtGui.framework/Versions
 
 *WARNING*: you can totally ruin your Qt installation with this stuff!
 
+To get some information about a library, you can try something like this:
+
+```
+otool -l /opt/local/Library/Frameworks/QtOpenGL.framework/QtOpenGL
+```
+
 # Old Issues
 
 Following issues are no issues anymore in the current SSR version.

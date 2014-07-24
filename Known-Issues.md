@@ -113,10 +113,12 @@ install_name_tool -change /opt/local/Library/Frameworks/QtGui.framework/Versions
 
 *WARNING*: you can totally ruin your Qt installation with this stuff!
 
-To get some information about a library, you can try something like this:
+To get some information about a library, you can try something like those:
 
 ```
+otool -L /opt/local/Library/Frameworks/QtOpenGL.framework/QtOpenGL
 otool -l /opt/local/Library/Frameworks/QtOpenGL.framework/QtOpenGL
+otool -D /opt/local/Library/Frameworks/QtOpenGL.framework/QtOpenGL
 ```
 
 # Old Issues

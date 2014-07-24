@@ -111,6 +111,8 @@ install_name_tool -change /opt/local/Library/Frameworks/QtCore.framework/Version
 install_name_tool -change /opt/local/Library/Frameworks/QtGui.framework/Versions/4/QtGui /opt/local/lib/libQtGui.dylib /opt/local/Library/Frameworks/QtOpenGL.framework/QtOpenGL
 ```
 
+You need the appropriate rights to change the library files, so you probably need to use `sudo` before the commands.
+
 *WARNING*: you can totally ruin your Qt installation with this stuff!
 
 To get some information about a library, you can try something like those:

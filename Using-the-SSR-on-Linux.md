@@ -1,1 +1,1 @@
-TO DO
+Look here: http://ssr.readthedocs.org/en/manual/operation.html#running-the-ssr

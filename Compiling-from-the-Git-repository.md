@@ -1,12 +1,1 @@
-TODO
-
-See this [[Installation section|Installing-on-GNU-Linux]]
-
-Extra dependencies:
-
-* **libtool**
-* **automake**
-
-Run `./autogen.sh`.
-
-Additional macports: autoconf, automake
+Look here: http://ssr.readthedocs.org/en/manual/operation.html#compiling-and-installing-from-the-git-repository

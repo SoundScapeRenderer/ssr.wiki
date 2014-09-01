@@ -8,3 +8,4 @@ It was developed at the Quality and Usability Lab at TU Berlin (http://qu.tu-ber
 
 We didn't try any other operating systems, but if you did, feel free to edit this Wiki-page or drop us a note at ssr@spatialaudio.net.
 
+Thw Wiki pages that you are look at are legacy. The most recent version of the documentation is found here: http://ssr.readthedocs.org/en/manual/index.html

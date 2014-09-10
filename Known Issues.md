@@ -1,0 +1,1 @@
+A list of current known issues and their workarounds are found here: http://ssr.readthedocs.org/en/manual/operation.html#known-issues-linux-mac-os-x.

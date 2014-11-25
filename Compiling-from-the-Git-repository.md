@@ -1,1 +1,1 @@
-Look here: http://ssr.readthedocs.org/en/manual/operation.html#compiling-and-installing-from-the-git-repository
+Look here: http://ssr.readthedocs.org/en/latest/operation.html#compiling-and-installing-from-the-git-repository

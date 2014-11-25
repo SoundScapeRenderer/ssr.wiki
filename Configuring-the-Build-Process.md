@@ -1,1 +1,1 @@
-Look here: http://ssr.readthedocs.org/en/manual/operation.html#configuring-and-compiling
+Look here: http://ssr.rtfd.org/en/latest/operation.html#configuring-and-compiling

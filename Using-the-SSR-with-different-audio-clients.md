@@ -1,1 +1,1 @@
-Look here: http://ssr.readthedocs.org/en/manual/operation.html#using-the-ssr-with-different-audio-clients
+Look here: http://ssr.rtfd.org/en/latest/operation.html#using-the-ssr-with-different-audio-clients

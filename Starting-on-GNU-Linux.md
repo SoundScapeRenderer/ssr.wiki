@@ -1,1 +1,1 @@
-Look here: http://ssr.readthedocs.org/en/manual/operation.html#running-the-ssr
+Look here: http://ssr.rtfd.org/en/latest/operation.html#running-the-ssr

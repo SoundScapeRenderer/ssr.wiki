@@ -1,1 +1,0 @@
-Look here: http://ssr.rtfd.org/en/latest/operation.html#using-the-ssr-with-different-audio-clients

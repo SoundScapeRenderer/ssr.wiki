@@ -1,1 +1,0 @@
-Look here: http://ssr.rtfd.org/en/latest/operation.html#running-the-ssr

@@ -1,3 +1,5 @@
-The SoundScape Renderer (SSR) is a tool for real-time spatial audio reproduction, providing a variety of rendering algorithms.
+# Future development of the SSR
 
-Please visit the SSR homepage at http://spatialaudio.net/ssr/!
+The SoundScape Renderer (SSR) is a tool for real-time spatial audio reproduction, providing a variety of rendering algorithms. In this wiki we are collecting ideas for its future.
+
+If you are a user, please visit our homepage at http://spatialaudio.net/ssr/ or our documentation at ssr.rtfd.org instead!

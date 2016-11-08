@@ -12,3 +12,4 @@ At the moment the following topics are discussed
 * **[[Browser-GUI]]**
 * **[[SSR-and-Windows]]**
 * **[[SSR-IP-OSC-interface]]**
+* **[[Add-developer-documentation]**

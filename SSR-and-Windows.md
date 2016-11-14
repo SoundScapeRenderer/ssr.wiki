@@ -10,7 +10,7 @@
 1. ecasound is responsible for playback of wav files. This is not needed as the audio input could also provided by other means such as a DAW. But I guess this would require that the DAW or whatever we use is able to work together with jack. [Ardour](https://ardour.org) might be one solution, as it [seems to be available under Windows](https://ardour.org/windows.html). ecasound can be switched of by don't defining `ENABLE_ECASOUND` in the build system.
 2. In order to fix file handling the [`posixpathtools.h` file](https://github.com/SoundScapeRenderer/ssr/blob/master/src/posixpathtools.h) needs to be ported. In addition, one has to check that the correct implementation is used on each system. Maybe it is more elegant to use an external library for this, like [this one from Boost](http://www.boost.org/doc/libs/1_62_0/libs/filesystem/doc/index.htm).
 3. ...
-4. There is [SSR #57](https://github.com/SoundScapeRenderer/ssr/pull/57), which works nicely under Linux and should also work under Windows. However, on the long run this should be solved be [APF #7](https://github.com/AudioProcessingFramework/apf/issues/7).
+4. There is [SSR #57](https://github.com/SoundScapeRenderer/ssr/pull/57), which works nicely under Linux and should also work under Windows. However, on the long run this should be solved by [APF #7](https://github.com/AudioProcessingFramework/apf/issues/7).
 
 ## Parts of the SSR already running under Windows
 

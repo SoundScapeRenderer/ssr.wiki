@@ -11,7 +11,7 @@
 2. In order to fix file handling the [`posixpathtools.h` file](https://github.com/SoundScapeRenderer/ssr/blob/master/src/posixpathtools.h) needs to be ported. In addition, one has to check that the correct implementation is used on each system. Maybe it is more elegant to use an external library for this, like [this one from Boost](http://www.boost.org/doc/libs/1_62_0/libs/filesystem/doc/index.htm).
 
    If we wait long enough, we can simply use the `filesystem` library from C++17: http://en.cppreference.com/w/cpp/filesystem
-3. ...
+3. According to [Jack for Windows](http://jackaudio.org/faq/jack_on_windows.html) there are already native Windows applications and it's even working with ASIO audio applications. This means that DAWs could be routed to the SSR for playback, which would be a very powerful replacement for ecasound.
 4. There is [SSR #57](https://github.com/SoundScapeRenderer/ssr/pull/57), which works nicely under Linux and should also work under Windows. However, on the long run this should be solved by [APF #7](https://github.com/AudioProcessingFramework/apf/issues/7).
 
 ## Parts of the SSR already running under Windows

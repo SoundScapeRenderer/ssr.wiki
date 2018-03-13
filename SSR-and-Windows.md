@@ -23,3 +23,7 @@ There exist already a few examples of parts of the SSR running under Windows:
 * Nhat Duc Tran, a student of Jens Ahrens, has compiled a binaural only version of the SSR (without head tracking) in JUCE, which can run under Windows as a VST-plugin or standalone: https://github.com/SoundScapeRenderer/JuceSSRPlugin
 
 * Fiete Winter has compiled the binaural and BRS renderer as mex files to work with Matlab under Linux, Mac, and Windows. This is part of the [Binaural Simulator](https://github.com/TWOEARS/binaural-simulator) of the [Two!Ears](http://twoears.eu) project. There is also [some documentation](http://docs.twoears.eu/en/latest/binsim/install/windows/) available on how to compile the sources under Windows.
+
+* There is a fork that uses [MXE](http://mxe.cc/) to cross compile from Linux to Windows
+https://github.com/chris-hld/ssr/tree/mxe .
+Here, Ecasound is missing. All other dependencies are linked statically. Install [Jack 64 bit Windows](http://jackaudio.org/downloads/) and give it a try!

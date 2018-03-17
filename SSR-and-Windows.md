@@ -26,4 +26,4 @@ There exist already a few examples of parts of the SSR running under Windows:
 
 * There is a fork that uses [MXE](http://mxe.cc/) to cross compile from Linux to Windows
 https://github.com/chris-hld/ssr/tree/mxe .
-Here, Ecasound is missing. All other dependencies are linked statically. Install [Jack 64 bit Windows](http://jackaudio.org/downloads/) and give it a try!
+Here, Ecasound and head-tracker support is missing (not yet ported). Install [Jack 64 bit Windows](http://jackaudio.org/downloads/), adapt `ssr.conf` and give it a try!

@@ -18,6 +18,8 @@ The best solution in the long term might be to expand the SSR network interface,
 
 There was a start on this general solution with the goal to support XML and WebSocket at https://github.com/SoundScapeRenderer/SSR-Network, but it was not finished.
 
+Publish/subscribe system (including 3D support) was implemented in #127
+
 ## Other points
 
 * With the current network interface it can happen that the SSR is not able to perform changes as expected, if the commands are send in very short time intervals. This could be solved by the subscription mechanism explained above or by adding a rate limitation.

@@ -18,7 +18,7 @@ The best solution in the long term might be to expand the SSR network interface,
 
 There was a start on this general solution with the goal to support XML and WebSocket at https://github.com/SoundScapeRenderer/SSR-Network, but it was not finished.
 
-Publish/subscribe system (including 3D support) was implemented in #127
+Publish/subscribe system (including 3D support) was implemented in https://github.com/SoundScapeRenderer/ssr/pull/127
 
 ## Other points
 

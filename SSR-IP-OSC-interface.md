@@ -1,3 +1,8 @@
+[UPDATE (2021): There is still no OSC interface (but there is an unfinished PR: [#122](https://github.com/SoundScapeRenderer/ssr/pull/122)).
+However, two additional protocols have been added: WebSocket and FUDI, see https://ssr.readthedocs.io/en/latest/network.html]
+
+----
+
 There are good reasons to include an OSC interface into the SSR. One is for example to be able to exchange existing ISONO renderer in cave environments with the SSR. Those renderer are informed by OSC commands about changes in source positions and so on.
 At the moment the SSR can process instructions using XML commands, which are send over a network interface. Have a look [at the network interface documentation](http://ssr.readthedocs.io/en/latest/network.html) for details on the instructions that can be send.
 

@@ -30,3 +30,5 @@ There exist already a few examples of parts of the SSR running under Windows:
 https://github.com/chris-hld/ssr/tree/mxe .
 Here, Ecasound is missing and only the Razor head tracker is ported yet. Install [Jack 64 bit Windows](http://jackaudio.org/downloads/), adapt `ssr.conf` and give it a try!
 Pre-compiled releases are available here:https://github.com/chris-hld/ssr/releases
+
+* The Pure Data externals (https://github.com/SoundScapeRenderer/ssr/tree/master/flext) can be compiled on Windows (and they are even compiled and uploaded with every CI run)
